@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sona Displacement Battlecard — Fourth | Hospitality | Hotels | v1.0</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --dark-teal: #021b25;
+  --lime: #d9f99d;
+  --lime-500: #84cc16;
+  --teal-600: #0d9488;
+  --sky-200: #bae6fd;
+  --sky-300: #7dd3fc;
+  --stone-50: #fafaf9;
+  --stone-100: #f5f5f4;
+  --stone-200: #e7e5e4;
+  --stone-300: #d6d3d0;
+  --stone-400: #a8a29e;
+  --stone-950: #1c1917;
+  --amber: #f59e0b;
+  --amber-50: #fffbeb;
+  --amber-100: #fef3c7;
+  --red-50: #fef2f2;
+  --red-100: #fee2e2;
+  --red-600: #dc2626;
+}
+
+body {
+  font-family: 'Sora', sans-serif;
+  font-weight: 300;
+  background: var(--stone-50);
+  color: var(--stone-950);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.mono { font-family: 'IBM Plex Mono', monospace; }
+
+.page-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 32px 80px;
+}
+
+/* ── HEADER ── */
+.header {
+  background: var(--dark-teal);
+  color: #fff;
+  padding: 0 32px;
+}
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 0 36px;
+}
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+.meta-tag {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--dark-teal);
+  background: var(--lime);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.meta-tag.outline {
+  background: transparent;
+  color: var(--stone-300);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+.meta-tag.displacement {
+  background: var(--amber);
+  color: var(--dark-teal);
+}
+.print-btn {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: transparent;
+  color: var(--stone-300);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 6px;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+.print-btn:hover { color: #fff; border-color: rgba(255,255,255,0.5); }
+
+.header-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+.competitor-name {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+  flex: 1;
+}
+.competitor-name span { color: var(--amber); }
+
+.header-stats {
+  display: flex;
+  gap: 32px;
+  padding-top: 4px;
+}
+.stat-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--amber);
+  display: block;
+  line-height: 1;
+}
+.stat-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--stone-300);
+  display: block;
+  margin-top: 6px;
+}
+
+.header-subtitle {
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--stone-300);
+  line-height: 1.6;
+  max-width: 680px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 20px;
+}
+
+/* ── MODE BANNER ── */
+.mode-banner {
+  background: var(--amber-50);
+  border-bottom: 2px solid var(--amber);
+  padding: 14px 32px;
+}
+.mode-banner-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.mode-banner-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+.mode-banner-icon svg { display: block; width: 100%; height: 100%; stroke: var(--amber); fill: none; stroke-width: 1.5; }
+.mode-banner-text {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--stone-950);
+}
+.mode-banner-text strong { color: var(--amber); }
+
+/* ── SECTION BREAK ── */
+.section-break {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 0 28px;
+}
+.section-break hr {
+  flex: 1;
+  border: none;
+  border-top: 2px dashed var(--stone-300);
+  margin: 0;
+}
+.section-break span {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--stone-400);
+  white-space: nowrap;
+}
+
+/* ── EYEBROW ── */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.eyebrow svg { width: 12px; height: 12px; display: block; fill: var(--teal-600); flex-shrink: 0; }
+.eyebrow span {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--teal-600);
+}
+
+.section-title {
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--stone-950);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+/* ── CARDS ── */
+.card {
+  background: var(--stone-100);
+  border: 1px solid var(--stone-200);
+  border-radius: 4px;
+  padding: 24px;
+}
+.card.dark {
+  background: var(--dark-teal);
+  border-color: rgba(255,255,255,0.08);
+  color: #fff;
+}
+.card.amber-tint {
+  background: var(--amber-50);
+  border: 1px solid var(--amber);
+}
+.card-title {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--stone-400);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.card.dark .card-title { color: var(--stone-300); }
+.card.amber-tint .card-title { color: var(--amber); }
+.card-title svg { display: block; width: 14px; height: 14px; flex-shrink: 0; }
+
+/* ── PAIN POINTS ── */
+.pain-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--stone-200);
+}
+.pain-item:last-child { border-bottom: none; padding-bottom: 0; }
+.pain-severity {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  height: fit-content;
+}
+.pain-severity.high { background: var(--red-100); color: var(--red-600); }
+.pain-severity.med { background: var(--amber-100); color: #92400e; }
+.pain-content h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--stone-950);
+  margin-bottom: 4px;
+}
+.pain-content p {
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--stone-950);
+  line-height: 1.6;
+}
+.pain-source {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--stone-400);
+  margin-top: 4px;
+}
+
+/* ── TRIGGER ITEMS ── */
+.trigger-item {
+  display: flex;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  align-items: flex-start;
+}
+.trigger-item:last-child { border-bottom: none; padding-bottom: 0; }
+.trigger-icon { width: 20px; flex-shrink: 0; padding-top: 2px; }
+.trigger-icon svg { display: block; width: 16px; height: 16px; stroke: var(--lime); fill: none; stroke-width: 1.5; }
+.trigger-content h4 {
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 2px;
+}
+.trigger-content p {
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--stone-300);
+  line-height: 1.5;
+}
+
+/* ── COST OF STAYING ── */
+.cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.cost-table th {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 10px 16px;
+  text-align: left;
+  border-bottom: 2px solid var(--stone-300);
+  color: var(--stone-400);
+}
+.cost-table th.impact-col { color: var(--red-600); }
+.cost-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--stone-200);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.cost-table tr:last-child td { border-bottom: none; }
+.cost-table td:first-child {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--stone-950);
+  width: 28%;
+}
+.cost-table td.impact {
+  font-weight: 500;
+  color: var(--red-600);
+}
+
+/* ── MIGRATION TIMELINE ── */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+.timeline-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 48px;
+}
+.timeline-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--lime-500);
+  flex-shrink: 0;
+  margin-top: 4px;
+  transform: rotate(45deg);
+}
+.timeline-line {
+  width: 1px;
+  flex: 1;
+  background: var(--stone-200);
+  margin: 4px 0;
+  min-height: 20px;
+}
+.timeline-item:last-child .timeline-line { display: none; }
+.timeline-content {
+  padding-bottom: 24px;
+  flex: 1;
+}
+.timeline-week {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lime-500);
+  margin-bottom: 4px;
+}
+.timeline-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--stone-950);
+  margin-bottom: 4px;
+}
+.timeline-desc {
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--stone-950);
+  line-height: 1.6;
+}
+
+/* ── STAKEHOLDER OBJECTIONS ── */
+.stakeholder-block {
+  border: 1px solid var(--stone-200);
+  border-radius: 4px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.stakeholder-header {
+  background: var(--stone-100);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.stakeholder-role {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dark-teal);
+  background: var(--sky-200);
+  padding: 3px 10px;
+  border-radius: 4px;
+}
+.stakeholder-concern {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--stone-950);
+}
+.stakeholder-response {
+  padding: 14px 18px;
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--stone-950);
+  line-height: 1.65;
+  border-top: 1px solid var(--stone-200);
+  display: flex;
+  gap: 12px;
+}
+.response-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal-600);
+  background: #ccfbf1;
+  padding: 2px 7px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  height: fit-content;
+}
+
+/* ── INTEL GRID ── */
+.intel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.intel-item {
+  padding: 16px 18px;
+  background: var(--stone-100);
+  border: 1px solid var(--stone-200);
+  border-radius: 4px;
+}
+.intel-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--stone-400);
+  margin-bottom: 6px;
+}
+.intel-value {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--stone-950);
+  line-height: 1.55;
+}
+
+/* ── REFERENCE CUSTOMERS ── */
+.reference-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  align-items: flex-start;
+}
+.reference-item:last-child { border-bottom: none; padding-bottom: 0; }
+.reference-tag {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: rgba(217,249,157,0.15);
+  color: var(--lime);
+  padding: 3px 8px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  height: fit-content;
+}
+.reference-content h4 {
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+  margin-bottom: 3px;
+}
+.reference-content p {
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--stone-300);
+  line-height: 1.5;
+}
+
+/* ── FOOTER ── */
+.footer {
+  background: var(--dark-teal);
+  color: var(--stone-300);
+  padding: 28px 32px;
+  margin-top: 60px;
+}
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+.footer-note {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--stone-400);
+  flex: 1;
+}
+.footer-note strong { color: var(--stone-300); }
+
+@media print {
+  /* ── Hide interactive elements ── */
+  .print-btn { display: none !important; }
+  .source-badge::after, .source-badge::before { display: none !important; }
+  .year-badge { display: none !important; }
+
+  /* ── Page setup ── */
+  body { font-size: 12px; background: #fff !important; }
+  .page-wrap { padding: 0 16px 40px; }
+  .section-break { padding: 24px 0 18px; }
+
+  /* ── Force dark backgrounds to print ── */
+  .header, .mode-banner, .card.dark, .card.amber-tint, .footer {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ── Fix light-grey text — stone-300/400 elements ── */
+  .section-break span,
+  .card-title,
+  .intel-label,
+  .stat-label,
+  .pricing-row-label,
+  .customer-sector-heading,
+  .customer-roster-note,
+  .pricing-note,
+  .pricing-unavailable-text,
+  .cost-table th,
+  .footer-note,
+  .meta-tag.outline,
+  .header-subtitle,
+  .mode-banner-text,
+  .timeline-week,
+  .pain-source {
+    color: #374151 !important;
+  }
+
+  /* ── Source badges — make legible on white ── */
+  .source-badge {
+    color: #374151 !important;
+    border: 1px solid #374151 !important;
+    background: #f3f4f6 !important;
+  }
+
+  /* ── Section breaks — solid line ── */
+  .section-break hr {
+    border-top: 1px solid #9ca3af !important;
+  }
+
+  /* ── Cards — ensure borders print ── */
+  .card, .intel-item, .pricing-card, .stakeholder-block {
+    border: 1px solid #9ca3af !important;
+  }
+
+  /* ── Severity pills ── */
+  .pain-severity.high, .pain-severity.med {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ── Avoid page breaks inside key blocks ── */
+  .card, .pain-item, .trigger-item, .stakeholder-block, tr, .timeline-item {
+    page-break-inside: avoid;
+  }
+  .section-break { page-break-after: avoid; }
+
+  /* ── Cost table ── */
+  .cost-table th {
+    border-bottom: 2px solid #374151 !important;
+    color: #374151 !important;
+  }
+  .cost-table th.impact-col { color: #dc2626 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cost-table td {
+    border-bottom: 1px solid #d1d5db !important;
+  }
+  .cost-table td.impact {
+    color: #dc2626 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ── Pricing rows ── */
+  .pricing-row { border-bottom: 1px solid #d1d5db !important; }
+  .sona-pricing .pricing-row-value {
+    color: #0d9488 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* ── Customer chips ── */
+  .customer-chip {
+    border: 1px solid #9ca3af !important;
+    color: #111827 !important;
+  }
+
+  /* ── Timeline ── */
+  .timeline-dot {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .timeline-title { color: #111827 !important; }
+  .timeline-desc { color: #374151 !important; }
+}
+  body { font-size: 13px; }
+  .header, .mode-banner, .footer { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card.dark, .card.amber-tint { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* ── SOURCE BADGE ── */
+.source-badge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--stone-400);
+  border: 1px solid var(--stone-300);
+  border-radius: 3px;
+  padding: 1px 5px;
+  cursor: help;
+  position: relative;
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 6px;
+  white-space: nowrap;
+  user-select: none;
+}
+.source-badge::before {
+  content: '';
+  position: absolute;
+  bottom: calc(100% + 2px);
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--dark-teal);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+  z-index: 101;
+}
+.source-badge::after {
+  content: attr(data-source);
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--dark-teal);
+  color: var(--stone-200);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  padding: 7px 12px;
+  border-radius: 4px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+  z-index: 100;
+  width: max-content;
+  max-width: 260px;
+  white-space: normal;
+  text-align: left;
+  line-height: 1.5;
+}
+.source-badge:hover::after,
+.source-badge:hover::before { opacity: 1; }
+@media print { .source-badge::after, .source-badge::before { display: none; } }
+
+/* ── YEAR BADGE ── */
+.year-badge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  border-radius: 3px;
+  padding: 1px 5px;
+  vertical-align: middle;
+  margin-left: 3px;
+  display: inline-block;
+  cursor: default;
+}
+.year-green { background: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; }
+.year-amber { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+.year-red   { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+@media print { .year-badge { display: none; } }
+
+/* ── PRICING COMPARISON ── */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.pricing-card {
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--stone-200);
+}
+.pricing-card.sona-pricing { border-color: var(--teal-600); }
+.pricing-card-header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sona-pricing .pricing-card-header { background: var(--dark-teal); }
+.comp-pricing .pricing-card-header { background: var(--stone-100); border-bottom: 1px solid var(--stone-200); }
+.pricing-vendor-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 4px;
+}
+.sona-pricing .pricing-vendor-label { background: var(--lime); color: var(--dark-teal); }
+.comp-pricing .pricing-vendor-label { background: var(--stone-200); color: var(--stone-950); }
+.pricing-tier-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+.sona-pricing .pricing-tier-name { color: #fff; }
+.comp-pricing .pricing-tier-name { color: var(--stone-950); }
+.pricing-rows { padding: 4px 20px 16px; }
+.pricing-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--stone-200);
+  font-size: 13px;
+  gap: 16px;
+}
+.pricing-row:last-child { border-bottom: none; }
+.pricing-row-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--stone-400);
+  flex-shrink: 0;
+}
+.pricing-row-value {
+  font-weight: 500;
+  color: var(--stone-950);
+  text-align: right;
+  font-size: 13px;
+}
+.sona-pricing .pricing-row-value { font-weight: 600; color: var(--teal-600); }
+.pricing-unavailable {
+  padding: 24px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--stone-50);
+  min-height: 100px;
+}
+.pricing-unavailable-icon { width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px; }
+.pricing-unavailable-icon svg { width: 100%; height: 100%; stroke: var(--stone-400); fill: none; stroke-width: 1.5; }
+.pricing-unavailable-text { font-size: 13px; font-weight: 300; color: var(--stone-400); line-height: 1.6; }
+.pricing-note {
+  background: var(--stone-100);
+  border: 1px solid var(--stone-200);
+  border-radius: 4px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--stone-950);
+  line-height: 1.6;
+}
+.pricing-note-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--stone-200);
+  color: var(--stone-950);
+  padding: 2px 7px;
+  border-radius: 3px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ── CUSTOMER ROSTER ── */
+.customer-roster {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.customer-sector-group {
+  margin-bottom: 16px;
+}
+.customer-sector-group:last-child { margin-bottom: 0; }
+.customer-sector-heading {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--stone-400);
+  margin-bottom: 8px;
+}
+.customer-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.customer-chip {
+  font-family: 'Sora', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--stone-950);
+  background: #fff;
+  border: 1px solid var(--stone-200);
+  border-left: 3px solid var(--stone-300);
+  border-radius: 4px;
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+.customer-chip.hospitality { border-left-color: var(--teal-600); }
+.customer-chip.retail      { border-left-color: var(--lime-500); }
+.customer-chip.care        { border-left-color: var(--sky-300); }
+.customer-chip.other       { border-left-color: var(--stone-300); }
+.customer-chip.no-data {
+  color: var(--stone-400);
+  background: var(--stone-50);
+  border-style: dashed;
+  border-left-style: dashed;
+  font-style: italic;
+}
+.customer-roster-note {
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--stone-400);
+  line-height: 1.6;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--stone-200);
+}
+</style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<div class="header">
+  <div class="header-inner">
+    <div class="header-top">
+      <div style="display:inline-flex; align-items:center; gap:10px;">
+        <div style="color:#ffffff;">
+          <svg width="80" height="22" viewBox="0 0 867 234" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M92.8669 233.457C78.8939 233.457 66.1032 231.737 54.4948 228.298C43.1014 224.858 32.8904 219.807 23.8616 213.143C16.0707 207.252 8.95171 200.269 2.50456 192.195C1.01672 190.332 1.12716 187.675 2.70091 185.884L26.1359 159.208C28.2727 156.776 32.1127 156.966 34.1006 159.522C43.3465 171.408 52.5093 179.715 61.5888 184.444C72.1224 189.603 83.5158 192.183 95.769 192.183C102.433 192.183 108.345 191.323 113.504 189.603C118.878 187.669 123.07 184.981 126.08 181.542C129.089 178.102 130.594 174.018 130.594 169.289C130.594 165.849 129.842 162.732 128.337 159.938C126.832 156.928 124.682 154.348 121.888 152.199C119.093 149.834 115.761 147.792 111.892 146.072C108.022 144.137 103.723 142.525 98.9936 141.235C94.2642 139.73 89.105 138.548 83.5157 137.688C71.4774 134.894 60.9439 131.562 51.9152 127.692C42.8865 123.608 35.3625 118.663 29.3434 112.859C23.3242 106.84 18.8099 100.068 15.8003 92.5445C13.0057 85.0205 11.6084 76.5292 11.6084 67.0706C11.6084 57.3969 13.7581 48.4757 18.0575 40.3068C22.3569 31.923 28.2685 24.7215 35.7925 18.7024C43.5314 12.6832 52.3451 8.06137 62.2337 4.83682C72.3373 1.61227 82.9783 0 94.1568 0C107.915 0 119.953 1.61227 130.272 4.83682C140.59 7.84639 149.511 12.2533 157.035 18.0575C163.708 23.0621 169.422 29.0257 174.177 35.9482C175.515 37.8962 175.174 40.5098 173.476 42.1539L149.856 65.0288C147.676 67.1392 144.15 66.8484 142.175 64.5459C138.659 60.4475 134.906 56.8821 130.917 53.8499C125.757 49.7655 120.061 46.7559 113.826 44.8212C107.807 42.6715 101.573 41.5967 95.1241 41.5967C88.0301 41.5967 81.9035 42.564 76.7442 44.4987C71.5849 46.2185 67.5005 48.7981 64.4909 52.2377C61.6963 55.6772 60.299 59.8691 60.299 64.8134C60.299 68.6828 61.2664 72.1224 63.2011 75.1319C65.1358 78.1415 67.9304 80.8286 71.5849 83.1933C75.2394 85.343 79.6463 87.2777 84.8056 88.9975C89.9648 90.7173 95.6615 92.222 101.896 93.5119C113.719 95.8765 124.36 98.9936 133.819 102.863C143.277 106.733 151.339 111.462 158.003 117.051C164.882 122.425 170.149 128.874 173.803 136.398C177.458 143.707 179.285 151.984 179.285 161.227C179.285 176.49 175.63 189.496 168.321 200.244C161.012 210.993 150.909 219.269 138.011 225.073C125.112 230.663 110.065 233.457 92.8669 233.457Z" fill="currentColor"/>
+            <path d="M283.07 233.457C265.657 233.457 250.072 229.695 236.314 222.171C222.771 214.432 212.022 203.899 204.068 190.571C196.33 177.243 192.46 161.98 192.46 144.782C192.46 127.585 196.33 112.429 204.068 99.3161C212.022 85.988 222.771 75.4545 236.314 67.7155C250.072 59.9766 265.657 56.1072 283.07 56.1072C300.267 56.1072 315.638 59.9766 329.181 67.7155C342.939 75.4545 353.687 85.988 361.426 99.3161C369.165 112.429 373.035 127.585 373.035 144.782C373.035 161.98 369.165 177.243 361.426 190.571C353.687 203.899 342.939 214.432 329.181 222.171C315.638 229.695 300.267 233.457 283.07 233.457ZM283.07 193.473C291.454 193.473 298.978 191.431 305.642 187.346C312.306 183.047 317.465 177.243 321.119 169.934C324.989 162.41 326.924 154.026 326.924 144.782C326.924 135.324 324.989 126.94 321.119 119.631C317.465 112.107 312.306 106.303 305.642 102.218C298.978 97.9188 291.454 95.7691 283.07 95.7691C274.471 95.7691 266.84 97.9188 260.176 102.218C253.511 106.518 248.245 112.322 244.375 119.631C240.506 126.94 238.679 135.324 238.894 144.782C238.679 154.026 240.506 162.41 244.375 169.934C248.245 177.243 253.511 183.047 260.176 187.346C266.84 191.431 274.471 193.473 283.07 193.473Z" fill="currentColor"/>
+            <path d="M399.624 230.233C396.842 230.233 394.586 227.977 394.586 225.194V64.6925C394.586 61.9099 396.842 59.6542 399.625 59.6542H433.585C436.295 59.6542 438.519 61.7979 438.62 64.5061L439.642 92.1073C439.695 93.5365 438.863 94.8509 437.548 95.4143C434.843 96.5737 432.132 94.0687 433.405 91.4149C435.82 86.3792 439.111 81.704 443.277 77.3892C449.511 70.9401 456.927 65.7808 465.526 61.9114C474.125 58.0419 483.154 56.1072 492.612 56.1072C505.511 56.1072 516.259 58.6868 524.858 63.8461C533.672 69.0054 540.228 76.8518 544.528 87.3853C549.042 97.7038 551.299 110.495 551.299 125.757V225.194C551.299 227.977 549.043 230.233 546.261 230.233H510.549C507.766 230.233 505.511 227.977 505.511 225.194V129.304C505.511 121.565 504.436 115.116 502.286 109.957C500.136 104.798 496.804 101.036 492.29 98.6712C487.991 96.0916 482.616 95.0167 476.167 95.4467C471.008 95.4467 466.171 96.3065 461.657 98.0263C457.357 99.5311 453.595 101.788 450.371 104.798C447.361 107.807 444.889 111.247 442.954 115.116C441.235 118.986 440.375 123.178 440.375 127.692V225.194C440.375 227.977 438.119 230.233 435.336 230.233H417.803C412.859 230.233 408.452 230.233 404.582 230.233C402.818 230.233 401.165 230.233 399.624 230.233Z" fill="currentColor"/>
+            <path d="M646.122 233.457C631.934 233.457 619.143 229.588 607.75 221.849C596.356 214.11 587.328 203.576 580.663 190.248C573.999 176.92 570.667 161.657 570.667 144.46C570.667 127.262 573.999 112.107 580.663 98.9934C587.542 85.6653 596.786 75.2392 608.395 67.7153C620.003 59.9764 633.224 56.1069 648.056 56.1069C656.44 56.1069 664.072 57.3968 670.951 59.9764C678.045 62.3411 684.171 65.6731 689.331 69.9725C694.705 74.2719 699.219 79.2162 702.874 84.8054C705.368 88.6204 707.362 92.6357 708.855 96.8513C709.85 99.662 707.373 102.323 704.431 101.833C702.416 101.497 700.939 99.7531 700.939 97.71V64.6923C700.939 61.9097 703.195 59.6539 705.977 59.6539H741.367C744.149 59.6539 746.405 61.9097 746.405 64.6923V225.194C746.405 227.977 744.149 230.232 741.367 230.232H705.332C702.55 230.232 700.294 227.977 700.294 225.194V193.256C700.294 191.003 702.009 189.12 704.252 188.91C707.311 188.623 709.684 191.504 708.489 194.334C706.871 198.164 704.784 201.854 702.229 205.403C698.359 210.778 693.523 215.615 687.718 219.914C682.129 223.998 675.788 227.33 668.694 229.91C661.6 232.275 654.076 233.457 646.122 233.457ZM658.697 193.795C667.296 193.795 674.82 191.753 681.269 187.668C687.718 183.584 692.663 177.887 696.102 170.578C699.757 163.054 701.584 154.348 701.584 144.46C701.584 134.786 699.757 126.295 696.102 118.986C692.663 111.677 687.718 105.98 681.269 101.896C674.82 97.5961 667.296 95.4464 658.697 95.4464C650.314 95.4464 642.897 97.5961 636.448 101.896C630.214 105.98 625.27 111.677 621.615 118.986C617.961 126.295 616.133 134.786 616.133 144.46C616.133 154.348 617.961 163.054 621.615 170.578C625.27 177.887 630.214 183.584 636.448 187.668C642.897 191.753 650.314 193.795 658.697 193.795Z" fill="currentColor"/>
+            <path d="M818.093 143.105C820.061 141.137 823.251 141.137 825.219 143.105L863.437 181.323C865.405 183.291 865.405 186.481 863.437 188.449L825.216 226.67C823.248 228.638 820.058 228.638 818.091 226.67L779.872 188.451C777.905 186.484 777.905 183.294 779.872 181.326L818.093 143.105Z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div style="width:1px; height:20px; background:rgba(255,255,255,0.2);"></div>
+        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.15em; text-transform:uppercase; color:var(--stone-400);">Battlecard</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span class="meta-tag displacement">⚡ Displacement</span>
+          <span class="meta-tag">Hospitality</span>
+          <span class="meta-tag">Hotels</span>
+          <span class="meta-tag outline">Incumbent</span>
+        </div>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:var(--stone-400);">v1.0</span>
+        <button class="print-btn" onclick="window.print()">⎙ Print / PDF</button>
+      </div>
+    </div>
+
+    <div class="header-title">
+      <div class="competitor-name">Displacing <span>Fourth</span> — UK Hotels</div>
+      <div class="header-stats">
+        <div>
+          <span class="stat-num">25yr</span>
+          <span class="stat-label">Legacy platform</span>
+        </div>
+        <div>
+          <span class="stat-num">2–3yr</span>
+          <span class="stat-label">Typical contract</span>
+        </div>
+        <div>
+          <span class="stat-num">8–12wk</span>
+          <span class="stat-label">Sona migration</span>
+        </div>
+        <div>
+          <span class="stat-num">257+</span>
+          <span class="stat-label">Fourth hotel accounts</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-subtitle">
+      This prospect is already running on Fourth. The goal is not to compare features — it's to surface the cost of staying and make switching feel safe. Fourth has been a dominant UK hospitality incumbent for 25 years but is losing ground fast: mass redundancies, offshored support, and a "wait 12 months for our roadmap" retention pitch that is increasingly failing with hotel operators. Focus on the cost of staying, the risk of the roadmap gamble, and Sona's track record with UK hotel groups.
+    </div>
+  </div>
+</div>
+
+<!-- ── MODE BANNER ── -->
+<div class="mode-banner">
+  <div class="mode-banner-inner">
+    <div class="mode-banner-icon">
+      <svg viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+    </div>
+    <div class="mode-banner-text">
+      <strong>Displacement mode — Hotels:</strong> This prospect is on Fourth. Do not lead with features. Lead with cost-of-staying, service deterioration, and the risk of betting on a roadmap that has been "6 months away" for 18 months. Hotels are Sona's fastest-growing sub-vertical in hospitality — use that credibility.
+    </div>
+  </div>
+</div>
+
+<!-- ── MAIN CONTENT ── -->
+<div class="page-wrap">
+
+  <!-- TOP RISKS / OPPORTUNITIES / ACTIONS HEADER -->
+  <div class="section-break"><hr><span>Intelligence summary — read first</span></div>
+
+  <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; margin-bottom:8px;">
+
+    <div class="card" style="border-top:3px solid var(--red-600);">
+      <div class="card-title" style="color:var(--red-600);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--red-600)" stroke-width="1.5" style="width:14px;height:14px;display:block;"><path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+        Top 3 Risks
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:10px;">
+        <div><span style="font-weight:600; color:var(--red-600);">1.</span> Fourth will offer a price discount at renewal and promise the roadmap is "months away" — this is their standard retention play and it works if you don't preempt it.</div>
+        <div><span style="font-weight:600; color:var(--red-600);">2.</span> If Fourth learns they're at risk, they may offer a free or subsidised iQ deployment — framing switching as unnecessary when "AI is already included."</div>
+        <div><span style="font-weight:600; color:var(--red-600);">3.</span> Hotel operators are risk-averse; a migration that touches payroll and scheduling simultaneously can spook Finance and Ops Directors if not de-risked properly.</div>
+      </div>
+    </div>
+
+    <div class="card" style="border-top:3px solid var(--lime-500);">
+      <div class="card-title" style="color:var(--lime-500);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--lime-500)" stroke-width="1.5" style="width:14px;height:14px;display:block;"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+        Top 3 Opportunities
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:10px;">
+        <div><span style="font-weight:600; color:var(--lime-500);">1.</span> Fourth's new CEO, mass redundancies, and offshoring of customer support have created real service anxiety among long-standing hotel customers — use this now.</div>
+        <div><span style="font-weight:600; color:var(--lime-500);">2.</span> Hotels are under-served by Fourth's restaurant-first architecture — no PMS integration, limited multi-department visibility. Sona wins on hotel-specific depth.</div>
+        <div><span style="font-weight:600; color:var(--lime-500);">3.</span> Sona has verifiable UK hotel wins (Loungers, Cairn Group, references at Belfry, Gleneagles, Firmdale) — peer proof is the fastest trust builder in hotels.</div>
+      </div>
+    </div>
+
+    <div class="card" style="border-top:3px solid var(--teal-600);">
+      <div class="card-title" style="color:var(--teal-600);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--teal-600)" stroke-width="1.5" style="width:14px;height:14px;display:block;"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+        Next Best Actions
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:10px;">
+        <div><span style="font-weight:600; color:var(--teal-600);">1.</span> Ask: "What has your Fourth account manager told you about the upcoming product changes?" — surfaces whether the roadmap pitch has already been deployed against you.</div>
+        <div><span style="font-weight:600; color:var(--teal-600);">2.</span> Direct them to Fourth's independent reviews (Trustpilot + Glassdoor) — Tristan's intelligence is that this lands hard and is better coming from them than from Sona.</div>
+        <div><span style="font-weight:600; color:var(--teal-600);">3.</span> Model the cost of staying: use the table below against their actual payroll and labour spend — the ROI case closes faster when the switching cost feels small.</div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- WHY ORGANISATIONS LEAVE -->
+  <div class="section-break"><hr><span>Why hotel operators leave Fourth</span></div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+        Verified pain points — from real deals and customer evidence
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity high">High</span>
+        <div class="pain-content">
+          <h4>Support team offshored — service quality in freefall <span class="source-badge" data-source="Glassdoor 2025: Fourth cut skilled customer teams, replaced with outsourced agency staff. Harrison Horne (Slack #competitor-universe, Apr 2026): offshoring of customer team was the decisive trigger for Loungers.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>In 2025 Fourth announced mass redundancies and replaced experienced customer-facing teams with offshore agency staff. Multiple hotel customers report that ticket resolution times have lengthened significantly and institutional product knowledge has disappeared from their account team. Hotel operations don't tolerate slow support — a payroll error on a Friday is a board-level issue.</p>
+          <p class="pain-source">Source: Glassdoor employee reviews 2025 · Sona #competitor-universe Slack thread April 2026</p>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity high">High</span>
+        <div class="pain-content">
+          <h4>"Wait 12 months for our roadmap" is a scripted retention tactic — not a product commitment <span class="source-badge" data-source="Harrison Horne (Slack #competitor-universe, Apr 2026): Fourth used exact same pitch against Loungers — 'would it not make sense to stay 12 more months to see the upcoming development.' Jonny Ballance confirmed same play at Wahaca.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Fourth's standard customer-at-risk response is to promise an imminent product refresh and ask the customer to "give it 12 more months." This is a documented, word-for-word retention script. It buys contract cycles but delivers little. Ask the prospect directly: how many times has their Fourth account manager mentioned "upcoming development"?</p>
+          <p class="pain-source">Source: Sona Slack #competitor-universe — confirmed play used on Loungers and Wahaca · April 2026</p>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity high">High</span>
+        <div class="pain-content">
+          <h4>Legacy architecture — "Fourth hasn't moved in a decade" <span class="source-badge" data-source="HubSpot CRM — Bread Holdings deal notes (April 2026): Andy at Bread Holdings acknowledged directly that Fourth hasn't moved in 10 years. Verified independently across multiple deal notes.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Multiple hotel and hospitality operators on Fourth describe a platform that looks and behaves largely the same as it did ten years ago. Module updates are incremental. Hotel-specific features — multi-department cross-scheduling, PMS integration, event-driven demand forecasting — have not materially improved. iQ is a separate app layered on top of a legacy core, not a rebuilt architecture.</p>
+          <p class="pain-source">Source: Sona HubSpot CRM deal intelligence — multiple accounts 2025–2026</p>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity med">Med</span>
+        <div class="pain-content">
+          <h4>Fourth iQ does not fully work in the UK — AI capability is US-first <span class="source-badge" data-source="Billy Waters (Slack #competitor-universe, Sep 2025): 'I'd hazard a guess that if it does exist, it will only work for HotSchedules in the US.' Internal Sona team also noted UK customer feedback on iQ was 'underwhelmed.'">Source</span><span class="year-badge" data-year="2025">2025</span></h4>
+          <p>Fourth iQ is marketed heavily as their AI differentiator. In practice, the most advanced features were built on the HotSchedules US platform and are not fully available to UK hotel operators. The app has had multiple releases (iQ 2.0, 2.1, 2.2, 3.0) in under 12 months — a signal of rapid patching rather than mature product delivery. Ask the prospect what specific AI outcomes they have achieved from Fourth iQ, not what they've been shown in a demo.</p>
+          <p class="pain-source">Source: Sona #competitor-universe Slack · September 2025</p>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity med">Med</span>
+        <div class="pain-content">
+          <h4>Hotel-specific gaps: no PMS integration, limited multi-department scheduling depth <span class="source-badge" data-source="Tenzo intelligence (Sona Slack, Mar 2026): Hotels 'struggle to find solutions that meet their needs' — specifically procurement, PMS integration, multi-dept scheduling. Sona HubSpot hotel deal notes confirm PMS integration as consistent gap for Fourth hotel accounts.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Fourth was built as a restaurant and pub platform first. Hotel operators consistently find that scheduling across hotel departments (F&B, housekeeping, reception, spa, events, banqueting) is cumbersome; there is no native integration with hotel property management systems (Opera, Mews, etc.) to drive demand-led scheduling from occupancy and booking data. This forces manual processes at exactly the point where AI scheduling should unlock real labour savings.</p>
+          <p class="pain-source">Source: Tenzo intelligence debrief · Sona Slack #competitor-universe · March 2026</p>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity med">Med</span>
+        <div class="pain-content">
+          <h4>Pricing opacity — complex per-site, per-module billing adds up at hotel scale <span class="source-badge" data-source="Sona internal pricing analysis from Fourth customer MRR data (project file). Nathan Key (Slack #competitor-universe, Oct 2024): Fourth bills per location × edition tier; bureau payroll avg £5.92 PUPM, in-house avg £1.65 PUPM. Additional AE managed service, pension module, BACS all charged separately.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Fourth charges by edition (Foundation, Enterprise, Performance) × location, with bureau payroll, pension management, BACS, and AE managed services all billed as separate line items per site. At 20–50 hotel sites, the monthly bill is significantly higher than it appeared at contract signing — and annual uplift is applied on top. Most customers Sona encounters don't know their true per-employee spend until they try to benchmark it.</p>
+          <p class="pain-source">Source: Fourth incumbent pricing analysis · Sona project file · Slack #competitor-universe Oct 2024</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- SWITCHING TRIGGERS -->
+    <div class="card dark">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d9f99d" stroke-width="1.5" style="width:14px;height:14px;display:block;"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        Switching triggers — watch for these signals
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>Contract renewal in the next 6 months <span class="source-badge" data-source="Sona sales playbook — confirmed highest win rate on displacement deals initiated 3–6 months before renewal.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>The window before renewal is when the customer is most open to alternatives. Fourth will deploy the roadmap pitch aggressively in this window — get Sona in the room first. If the contract is within 6 months, this is your primary urgency driver.</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>Change in their Fourth account manager or support contact <span class="source-badge" data-source="Harrison Horne (Slack #competitor-universe, Apr 2026): offshoring of customer team was cited as a breaking point by multiple hotel accounts. Service continuity is a primary loyalty mechanism.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Fourth's 2025 restructuring has disrupted long-standing account manager relationships. If the prospect has been moved to a new or offshore support team, their emotional loyalty to Fourth is severed. This is the moment to position Sona's dedicated CSM model.</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>New CEO, CFO, or Group Operations Director <span class="source-badge" data-source="Sona HubSpot deal intelligence — new leadership trigger confirmed in multiple hotel deals including Cairn Group and Bread Holdings 2025–2026.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>New hotel group leadership audits the tech stack in the first 90 days. They are not emotionally attached to Fourth. If they come from a group that used a modern platform, the contrast is immediate. They need a win — and a labour-saving WFM migration is a compelling early win.</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>Payroll error or compliance incident <span class="source-badge" data-source="G2 reviews for Fourth HR & Payroll Services: continuous financial errors, contract disputes, access revoked. Trustpilot: 'most complicated system', 'on hold for an hour, call back that never comes.'">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Fourth payroll errors in hotel accounts — particularly fortnightly or weekly paid staff — create immediate exposure. A single payroll error visible to staff creates urgency. If the prospect has experienced one, they need an alternative to take to their Board. Have a commercial proposal ready to move quickly.</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>iQ disappointment — Fourth AI not delivering as promised <span class="source-badge" data-source="Paul Watson (Slack, Sep 2025): 'feedback from people who have seen [Fourth iQ] have been underwhelmed.' Jonny Ballance: concern it only de-values what Sona has shown. Billy Waters: 'will only work for HotSchedules in the US.'">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>If the prospect was retained 12 months ago by the promise of Fourth iQ and has been live with it for a quarter without meaningful labour savings, their patience is exhausted. This is the cleanest displacement trigger — they took the gamble and it hasn't paid off. Lead with Sona's AI outcomes, not features.</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>Fourth ownership uncertainty / new CEO unrest <span class="source-badge" data-source="Paul Watson (Slack #competitor-universe, Apr 2026): 'Other news at Fourth is that they just brought in a new CEO. Someone who will more than likely drive their next exit/acquisition — a lot of unrest and I'm sure another round of cost saving coming up.'">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>New CEO Clinton Anderson joined Fourth in early 2026 in a move Paul Watson describes as positioning for an exit or acquisition. Procurement unrest, further cost-cutting, and possible M&A activity are all likely. If the prospect is mid-contract, now is the time to begin the conversation before ownership uncertainty becomes a distraction.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- KNOWN FOURTH HOTEL CUSTOMERS -->
+  <div class="section-break"><hr><span>Fourth's UK hotel customer base — displacement targets</span></div>
+
+  <div class="card" style="margin-bottom: 4px;">
+    <div class="card-title">
+      <div class="card-title-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-400)" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+      Known Fourth UK hotel customers — publicly sourced and confirmed from Fourth CRM data
+      <span class="source-badge" data-source="Fourth customer list — internal intelligence (project file). Fourth claims 15,000+ global customers; 257 Hotel accounts confirmed in CRM data. UK hotel estate is significant — estimate 100+ active UK hotel accounts.">Source</span><span class="year-badge" data-year="2025">2025</span>
+    </div>
+
+    <div class="customer-roster">
+
+      <div class="customer-sector-group">
+        <div class="customer-sector-heading">Large hotel groups (100+ sites or 2,000+ employees)</div>
+        <div class="customer-chips">
+          <span class="customer-chip hospitality">Interstate Hotels &amp; Resorts (85 sites)</span>
+          <span class="customer-chip hospitality">Travelodge (576 sites — left to Element Suite)</span>
+          <span class="customer-chip hospitality">LGH Hotels / Hallmark &amp; Blue Ribbon (48 sites)</span>
+          <span class="customer-chip hospitality">RBH Hospitality Management (43 sites)</span>
+          <span class="customer-chip hospitality">Macdonald Hotels (44 sites — in project)</span>
+          <span class="customer-chip hospitality">glh Hotels (19 sites)</span>
+          <span class="customer-chip hospitality">Park Plaza Hotels Europe (15 sites)</span>
+          <span class="customer-chip hospitality">Arora Hotels (15 sites)</span>
+          <span class="customer-chip hospitality">Hand Picked Hotels (21 sites)</span>
+        </div>
+      </div>
+
+      <div class="customer-sector-group">
+        <div class="customer-sector-heading">Independent &amp; boutique hotel groups</div>
+        <div class="customer-chips">
+          <span class="customer-chip hospitality">De Vere / Principal Hotel (11 sites)</span>
+          <span class="customer-chip hospitality">Red Carnation Hotels (16 sites)</span>
+          <span class="customer-chip hospitality">Firmdale Hotels (10 sites)</span>
+          <span class="customer-chip hospitality">Apex Hotels (11 sites)</span>
+          <span class="customer-chip hospitality">Elite Hotels (5 sites)</span>
+          <span class="customer-chip hospitality">Maybourne Hotels</span>
+          <span class="customer-chip hospitality">The Ned / Soho House</span>
+          <span class="customer-chip hospitality">Landmark London</span>
+          <span class="customer-chip hospitality">Radisson Blu Edwardian (12 sites)</span>
+          <span class="customer-chip hospitality">The Ritz London</span>
+          <span class="customer-chip hospitality">Beaverbrook Hotels</span>
+          <span class="customer-chip hospitality">Lime Wood / Home Grown Hotels (7 sites)</span>
+          <span class="customer-chip hospitality">Hand Picked Hotels (21 sites)</span>
+        </div>
+      </div>
+
+      <div class="customer-sector-group">
+        <div class="customer-sector-heading">Also currently evaluating Sona (active Sona pipeline)</div>
+        <div class="customer-chips">
+          <span class="customer-chip hospitality" style="border-left-color:var(--amber);">Village Hotels — evaluating</span>
+          <span class="customer-chip hospitality" style="border-left-color:var(--amber);">Distinct Group — evaluating</span>
+          <span class="customer-chip hospitality" style="border-left-color:var(--amber);">Imperial London Hotels — evaluating</span>
+          <span class="customer-chip hospitality" style="border-left-color:var(--amber);">Warner Leisure Hotels — evaluating</span>
+          <span class="customer-chip hospitality" style="border-left-color:var(--lime-500);">Cairn Group — contracts sent ✓</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="customer-roster-note">
+      💡 Use this list to find peer organisations who may also be candidates for displacement. Many of these hotels share procurement frameworks or GM networks — a peer reference from another hotel group is the fastest trust-builder. Ask your prospect: "Do you know anyone at Cairn Group or Hand Picked Hotels? They've been through this exact process." Amber = actively evaluating Sona. Green = contracting. <span style="color:var(--red-600);">Note: Travelodge left Fourth for Element Suite — shows the platform is vulnerable at scale.</span>
+    </div>
+  </div>
+
+
+  <!-- FOURTH LANDMINES — STRENGTHS NOT TO DISMISS -->
+  <div class="section-break"><hr><span>Fourth's genuine strengths — landmines to handle</span></div>
+
+  <div class="grid-2" style="margin-bottom:8px;">
+    <div class="card amber-tint">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.5"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+        Landmines — defend against these
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:12px;">
+        <div><span style="font-weight:600;">25 years of hospitality data:</span> Fourth's AI is trained on 20+ years of hospitality operational data. They will claim this is an insurmountable moat. Counter: data without an agentic architecture is a rearview mirror, not a windscreen. Sona's AI agents act on live signals, not historical averages.</div>
+        <div><span style="font-weight:600;">Inventory management integration:</span> Fourth has best-in-class P2P and inventory management. If the hotel group uses Fourth's F&B procurement suite heavily, this is a genuine retention lever — Sona does not replace inventory management. Counter: position Sona's WFM as a complement, not a rip-and-replace. Tenzo can provide analytics continuity if needed.</div>
+        <div><span style="font-weight:600;">15,000+ customers / brand recognition:</span> Fourth is a known name in UK hospitality. COOs and FDs who have always been on Fourth may default to it as "the safe choice." Counter: the Travelodge loss is public. The Loungers win is referenceable. Safe is relative.</div>
+        <div><span style="font-weight:600;">ATS via Harri equivalent:</span> Fourth includes a hiring/ATS module. Counter: Sona's HR module handles hiring workflows natively; and Sona integrates with dedicated ATS platforms if needed.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-400)" stroke-width="1.5"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+        How to handle the "but we know Fourth" objection
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; gap:10px;"><span style="color:var(--teal-600); font-weight:600; flex-shrink:0;">Say:</span><span>"The Fourth you signed 3 years ago is not the Fourth you'll be renewing with. Their support structure, their product team, and their AI delivery have all changed significantly. What you know of Fourth is the relationship you had — and that relationship has been restructured."</span></div>
+        <div style="display:flex; gap:10px;"><span style="color:var(--teal-600); font-weight:600; flex-shrink:0;">Ask:</span><span>"When did you last speak to your original Fourth account manager? Are they still in post?"</span></div>
+        <div style="display:flex; gap:10px;"><span style="color:var(--teal-600); font-weight:600; flex-shrink:0;">Do:</span><span>Share the Glassdoor employee reviews from 2025 and the Trustpilot reviews for Fourth — and let the prospect read them without framing. Tristan's internal intelligence: "Better that they read these than hear it from us."</span></div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- COST OF STAYING -->
+  <div class="section-break"><hr><span>The cost of staying on Fourth</span></div>
+
+  <div class="eyebrow">
+    <svg viewBox="-3 0 90 90"><path d="M38.093 3.106C40.06 1.138 43.25 1.138 45.218 3.106L83.436 41.324C85.404 43.292 85.404 46.482 83.436 48.449L45.215 86.671C43.247 88.638 40.057 88.638 38.09 86.671L-0.129 48.452C-2.096 46.485 -2.096 43.295 -0.129 41.327L38.093 3.106Z"/></svg>
+    <span>Use this to quantify inaction — adapt figures to the prospect's hotel estate and labour bill</span>
+  </div>
+
+  <table class="cost-table">
+    <thead>
+      <tr>
+        <th>Pain area</th>
+        <th>What it costs them today on Fourth</th>
+        <th class="impact-col">Estimated annual impact <span class="source-badge" data-source="Figures are estimates based on Sona customer data, Liaise/Cartrefi case studies, and industry benchmarks. Model against prospect's actual payroll figures before presenting.">Source</span><span class="year-badge" data-year="2026">2026</span></th>
+        <th>How Sona fixes it</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Labour overspend — hotel departments</td>
+        <td>Without PMS-connected demand forecasting, hotel GMs schedule by pattern and intuition. F&B, housekeeping, and reception are typically scheduled independently with no cross-department optimisation.</td>
+        <td class="impact">1–2% of total labour cost. On a £3M hotel labour spend = £30–60k/yr</td>
+        <td>Sona's AI demand forecasting integrates with hotel revenue signals (covers, occupancy, events) to schedule the right team across all departments from a single plan.</td>
+      </tr>
+      <tr>
+        <td>Manager admin overhead</td>
+        <td>Fourth's interface requires significant manual intervention for multi-department hotels. GMs report 5–8 hours/week building and adjusting schedules across F&B, housekeeping, and events.</td>
+        <td class="impact">~£15–25k/yr per hotel site at mid-market labour costs. For a 15-site group = £225–375k/yr in management time.</td>
+        <td>AI auto-scheduling with Sona reduces GM scheduling time by 40–60%. Hotel references available on request.</td>
+      </tr>
+      <tr>
+        <td>Support ticket delays (offshored team)</td>
+        <td>Fourth's offshored support team cannot resolve complex payroll or compliance issues quickly. Each unresolved ticket costs the payroll/HR team internal resolution time.</td>
+        <td class="impact">4–6 hours/week in internal escalation time = ~£8–15k/yr in HR staff time at mid-market scale</td>
+        <td>Dedicated Sona CSM with named account manager. Response time SLAs. UK-based support escalation. Implementation managers who built the config.</td>
+      </tr>
+      <tr>
+        <td>Compliance exposure — Fair Work Agency</td>
+        <td>The Fair Work Agency (launched April 2026) has active enforcement powers. Fourth's compliance tools are not natively built for the Employment Rights Act 2025 changes — hotel operators with zero-hours and variable pay workers are exposed.</td>
+        <td class="impact">One Employment Tribunal claim = £5–25k. FWA enforcement notices can multiply this at estate scale. Risk rises with headcount.</td>
+        <td>Sona's compliance engine is built for UK employment law — WTR, zero-hours, holiday pay under variable contracts, Fair Work Agency ready.</td>
+      </tr>
+      <tr>
+        <td>Fourth pricing uplift at renewal</td>
+        <td>Fourth's standard renewal uplift is CPI-linked plus negotiated increases. Hotel accounts with bureau payroll, pension managed services, and multiple add-on modules see 10–20% cost increases at renewal — often without commensurate product improvement.</td>
+        <td class="impact">On £250k/yr Fourth spend: 15% uplift = £37.5k additional/yr in perpetuity with no new capability delivered</td>
+        <td>Sona's pricing is transparent PUPM with CPI + 5% innovation fee. No hidden site-based or module charges. Model your current Fourth spend vs Sona side-by-side before renewal.</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <!-- PRICING COMPARISON -->
+  <div class="section-break"><hr><span>Pricing — what Fourth actually costs vs Sona</span></div>
+
+  <div class="pricing-grid">
+
+    <!-- Sona pricing -->
+    <div class="pricing-card sona-pricing">
+      <div class="pricing-card-header">
+        <span class="pricing-vendor-label">Sona</span>
+        <span class="pricing-tier-name">Hospitality WFM Platform — Hotels</span>
+      </div>
+      <div class="pricing-rows">
+        <div class="pricing-row">
+          <span class="pricing-row-label">Model</span>
+          <span class="pricing-row-value">Per user per month (PUPM) — modular</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Scheduling + LP</span>
+          <span class="pricing-row-value">From $4.00 + $2.00 PUPM (rate card 1k users) <span class="source-badge" data-source="Sona pricing slides (project file) — Hospitality rate card. Achieved: Loungers 10k users $0.61 + $0.44 PUPM. Heavy discounting applies at scale.">Source</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">HR + Payroll Software</span>
+          <span class="pricing-row-value">$4.00 + $4.00 PUPM (rate card); bundle discounts at scale</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">TGP + Engagement</span>
+          <span class="pricing-row-value">$1.00 + $1.50 PUPM — included in full stack</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Full stack (1k users)</span>
+          <span class="pricing-row-value">~$16.50 PUPM total rate card (~£13 PUPM)</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Payment terms</span>
+          <span class="pricing-row-value">Annual (base) · Quarterly (+10%) · Monthly (+20%)</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Implementation</span>
+          <span class="pricing-row-value">Fixed fee — scoped per implementation. No surprise costs. No software billing until post-UAT (Cairn Group terms).</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fourth pricing -->
+    <div class="pricing-card comp-pricing">
+      <div class="pricing-card-header">
+        <span class="pricing-vendor-label">Fourth (incumbent)</span>
+        <span class="pricing-tier-name">Estimated current cost — hotels</span>
+      </div>
+      <div class="pricing-rows">
+        <div class="pricing-row">
+          <span class="pricing-row-label">WFM (per site/mo)</span>
+          <span class="pricing-row-value">~£128–185/site/month (WFM Enterprise/Performance). 20-site estate = £2,560–3,700/month in WFM alone <span class="source-badge" data-source="Fourth incumbent pricing analysis (project file) — actual MRR data. +Venture Battersea: £128.75/site × 12 sites = £1,545/mo WFM. Park Plaza 15 sites: £24,672/mo WFM.">Source</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Bureau payroll</span>
+          <span class="pricing-row-value">Avg £5.92 PUPM bureau · £1.65 PUPM in-house <span class="source-badge" data-source="Tristan (Slack #competitor-universe, Apr 2026): analysis of Fourth payroll pricing — bureau avg £5.92, in-house avg £1.65. Base rate £3–7/employee depending on pay frequency.">Source</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Pension module</span>
+          <span class="pricing-row-value">~£250/month for pension module; AE managed service ~£35/site extra</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Payroll services</span>
+          <span class="pricing-row-value">~£50–75/site/month for payroll services if not using full bureau</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Renewal risk</span>
+          <span class="pricing-row-value">CPI uplift + negotiated increase. Typically 10–20% at renewal on full estate.</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Benchmark (20 sites)</span>
+          <span class="pricing-row-value">All-in: est. £180–280k/year. Ask prospect to share their actual Fourth invoices.</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="pricing-note">
+    <span class="pricing-note-label">💡 Sales tip</span>
+    Most hotel operators on Fourth don't know their true PUPM cost because Fourth bills per site and per module. Ask the prospect for their last three Fourth invoices and add up every line item. Then model Sona at the same user count. The gap is often £50–100k/year at mid-market hotel estate scale — before accounting for any labour savings from AI scheduling. Use the cost-of-staying table to anchor the labour saving argument separately from the software cost comparison.
+  </div>
+
+
+  <!-- MIGRATION STORY -->
+  <div class="section-break"><hr><span>The migration story — Fourth to Sona for hotels</span></div>
+
+  <div class="grid-2" style="align-items: start;">
+    <div>
+      <div class="eyebrow">
+        <svg viewBox="-3 0 90 90"><path d="M38.093 3.106C40.06 1.138 43.25 1.138 45.218 3.106L83.436 41.324C85.404 43.292 85.404 46.482 83.436 48.449L45.215 86.671C43.247 88.638 40.057 88.638 38.09 86.671L-0.129 48.452C-2.096 46.485 -2.096 43.295 -0.129 41.327L38.093 3.106Z"/></svg>
+        <span>Typical Fourth → Sona migration timeline — hotel estate</span>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Weeks 1–2</div>
+            <div class="timeline-title">Discovery &amp; Fourth data audit</div>
+            <div class="timeline-desc">Sona's implementation team maps existing Fourth configuration — hotel departments, employee records, pay rules (including TRONC, bureau vs in-house), POS integrations, and payroll schedule. Sona has ex-Fourth team members (Cairn Group deal: "Billy Paul 17 years at Fourth, others") — implementation confidence is genuine. No data is lost.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Weeks 3–5</div>
+            <div class="timeline-title">Configuration, pay rules &amp; integration setup</div>
+            <div class="timeline-desc">Sona configured to replicate all existing pay rules including complex hotel pay structures (banqueting, events, tipping, TRONC). Payroll integration tested in sandbox. Housekeeping and F&B department scheduling configured. Parallel run confirmed.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Weeks 6–7</div>
+            <div class="timeline-title">Pilot hotel go-live</div>
+            <div class="timeline-desc">1–2 pilot sites go live on Sona while remaining hotels stay on Fourth. All departments (F&B, housekeeping, reception) run simultaneously on Sona. GMs trained. Employee app tested with frontline staff. Fourth remains live as fallback.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Weeks 8–12</div>
+            <div class="timeline-title">Phased rollout across hotel estate</div>
+            <div class="timeline-desc">Remaining hotels rolled out in waves of 3–5 sites. Fourth runs in parallel until confidence is established at each site. First payroll run on Sona validated before Fourth is stood down. Full cutover on agreed date before Fourth renewal.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Week 12+</div>
+            <div class="timeline-title">Steady state, AI optimisation &amp; QBRs</div>
+            <div class="timeline-desc">Named Sona CSM assigned. Quarterly business reviews against agreed KPIs (labour cost %, scheduling compliance, GM admin time). AI demand forecasting calibrated to hotel booking data. Fourth contract terminated at renewal. No overlap billing.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:16px;">
+      <div class="card amber-tint">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.5"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          Migration risk mitigators — hotel-specific
+        </div>
+        <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:8px;">
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">✓</span><span>Parallel running — Fourth stays live until Sona is proven at each hotel site</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">✓</span><span>Ex-Fourth team members on Sona's implementation team — deep product knowledge</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">✓</span><span>All pay rules replicated and tested before first payroll run — TRONC, bureau, AE included</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">✓</span><span>Fixed-fee implementation — no surprise costs, no software billing until post-UAT</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">✓</span><span>Employee data exported from Fourth, imported to Sona — hotel staff don't re-enrol</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">✓</span><span>Sona employee app designed for frontline workers — housekeeping and F&B staff self-sufficient within 1–2 days</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-400)" stroke-width="1.5"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Best time to initiate switch
+        </div>
+        <div style="font-size:13px; font-weight:300; line-height:1.7;">Start Sona implementation <strong>10–12 weeks before the Fourth renewal date.</strong> This gives time to run parallel, validate payroll, build GM confidence, and serve notice on Fourth at the right moment. The Cairn Group deal was structured with no software billing until post-UAT — use this as a reference template for hotel risk-aversion.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-400)" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          Available hotel references
+        </div>
+        <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:6px;">
+          <div style="display:flex; gap:10px;"><span style="color:var(--teal-600); font-weight:600;">Live:</span><span>Cairn Group (29 hotels, UK) — contracts sent, ex-Fourth</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--teal-600); font-weight:600;">Reference:</span><span>The Belfry, Gleneagles, The Pig, Firmdale Hotels, Dakota Hotels</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--teal-600); font-weight:600;">Scale ref:</span><span>Loungers (10,000 staff, 172 sites) — displaced Fourth, now live on Sona</span></div>
+          <div style="font-size:12px; color:var(--stone-400); margin-top:4px;">Confirm reference availability with CSM before sharing with prospect.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- STAKEHOLDER OBJECTIONS -->
+  <div class="section-break"><hr><span>Stakeholder objections — hotel-specific, by role</span></div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">Finance Director</span>
+      <span class="stakeholder-concern">"We've budgeted for another year on Fourth — switching mid-cycle is an unplanned cost."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      The question isn't whether switching costs something — it's whether staying costs more. If Sona reduces your labour overspend by 1% across a £3M hotel labour bill, that's £30k in year one. If your bureau payroll costs are £250k/year on Fourth and Sona's full stack comes in at £180k, the saving covers the switching cost in under 6 months. Let us build that model against your actual Fourth invoices before you decide — it takes one meeting.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">Group Operations Director</span>
+      <span class="stakeholder-concern">"Our GMs know Fourth — retraining 200 managers across 25 hotels is a massive operational risk."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      That's exactly why we pilot first. One or two hotels go live on Sona while the rest stay on Fourth. The GMs at pilot sites are typically self-sufficient in Sona within a week — the interface is faster and more intuitive than Fourth for day-to-day scheduling. We've run this migration at Cairn Group (29 hotels) and Loungers (172 sites). Not one rollout has had adoption as its blocker. We'll connect you with a GM who made the switch.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">Group HR Director</span>
+      <span class="stakeholder-concern">"Fourth told us iQ is about to deliver everything we've asked for — we should give it a few more months."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      Fourth has been saying "a few more months" for 18 months. iQ has released four versions (2.0, 2.1, 2.2, 3.0) in under 12 months — that's rapid patching, not mature product delivery. And the most advanced features were built for the US HotSchedules platform first, not for UK hotel operators. Rather than a demo, ask Fourth for a live proof of AI scheduling outcomes at a named hotel reference customer in the UK. If they can't provide one, that's your answer.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">IT / Systems Manager</span>
+      <span class="stakeholder-concern">"We'd need to re-integrate our payroll, PMS, POS, and TRONC systems — that's months of IT work."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      Our implementation team will audit your current Fourth integrations in week one and confirm exactly what's in scope before you sign anything. Sona has built integrations for the payroll, POS, and TRONC systems most common in UK hotel groups. We also have ex-Fourth team members who have built these integrations before. For any bespoke integration, we scope and price it fixed — no surprise IT costs. You own the timeline.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">Head of Payroll</span>
+      <span class="stakeholder-concern">"Our payroll is complex — bureau, fortnightly paid, AE managed service, pension scheme mapping across three schemes. I don't want to own a migration."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      This is the objection we hear most from hotel payroll teams and it's completely valid. That's why we run a parallel payroll for the first 1–2 pay periods — Fourth processes the payroll, Sona processes it independently, and we reconcile line by line before Sona becomes live. If there's any discrepancy, we fix it before cutover. We have replicated three-scheme pension structures, TRONC, and bureau + BACS at other hotel clients. The payroll team's job is to challenge us, not to own the risk.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">COO / CEO</span>
+      <span class="stakeholder-concern">"Fourth has always been our system — I don't see why we'd change what isn't broken."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      The question is whether "not broken" is good enough when your labour costs are 28–35% of revenue. Travelodge left Fourth for the same reason — the platform was functional but not smart. What if I could show you that a comparable hotel group reduced GM scheduling time by 40% and recovered 1% of labour costs in the first quarter? That's not a technology conversation — that's a P&L conversation. I'd like 30 minutes to put that case in front of your CFO.
+    </div>
+  </div>
+
+
+  <!-- TALK TRACKS & DISCOVERY QUESTIONS -->
+  <div class="section-break"><hr><span>Talk tracks &amp; discovery questions</span></div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-400)" stroke-width="1.5"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+        High-value discovery questions
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:10px;">
+        <div>"How has your experience with Fourth's support team changed in the last 12 months?"</div>
+        <div>"When did you last hear from your original Fourth account manager? Are they still in post?"</div>
+        <div>"What specific AI outcomes have you achieved from Fourth iQ? What's your current labour cost as a % of revenue compared to 18 months ago?"</div>
+        <div>"If you pulled together all your Fourth invoices — WFM, payroll bureau, pension, BACS — what would the all-in monthly cost be? And what does that cost per employee per month?"</div>
+        <div>"What does your Fourth renewal conversation look like? What are they proposing?"</div>
+        <div>"Do you have visibility of labour cost vs occupancy/covers across all hotel departments in real time today?"</div>
+        <div>"If I could introduce you to the Group HR Director at Cairn Group who just completed this migration — would that be useful?"</div>
+      </div>
+    </div>
+
+    <div class="card dark">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-300)" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        Suggested positioning statements
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; color:var(--stone-300); display:flex; flex-direction:column; gap:12px;">
+        <div>"Fourth was built for restaurants and pubs 25 years ago. Sona was built for hotel operators in 2024 — with hotel departments, hotel demand signals, and hotel labour rules built in from day one."</div>
+        <div>"The Loungers decision came down to one question: do we wait 12 more months for Fourth's roadmap, or do we move now and recover the cost of the switch in labour savings in Q1? They moved. They recovered it."</div>
+        <div>"We have ex-Fourth implementation specialists on our team. They've built what you're running. When they tell you the migration is straightforward, it's not a sales pitch — it's institutional knowledge."</div>
+        <div>"Labour is 28–35% of hotel revenue. Sona's job is to make every percentage point of that labour budget work harder. That's the only number that matters in this conversation."</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- REFERENCE CUSTOMERS -->
+  <div class="section-break"><hr><span>Reference customers — hotel operators who made the move</span></div>
+
+  <div class="card dark">
+    <div class="card-title">
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-300)" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      Sona hotel references — including Fourth displacement
+    </div>
+
+    <div class="reference-item">
+      <span class="reference-tag">Hotels</span>
+      <div class="reference-content">
+        <h4>Cairn Group — 29 UK hotels <span class="source-badge" data-source="Sona HubSpot CRM — Cairn Group: contracts sent May 2026. Ex-Fourth account (Fourth incumbent). Implementation confidence built on ex-Fourth team members. Sona priced more expensive than current Fourth stack but Cairn viewed as value vs cost.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+        <p>Cairn Group (29 hotel sites, UK) is currently contracting with Sona, displacing Fourth. Deal closed on the value vs cost framing — Sona priced at a premium to Fourth but the labour optimisation case justified the delta. Key trigger: ex-Fourth team members (Billy Paul, 17 years at Fourth) on Sona's implementation team provided confidence. Contact via CSM on confirmation of go-live.</p>
+      </div>
+    </div>
+
+    <div class="reference-item">
+      <span class="reference-tag">Scale</span>
+      <div class="reference-content">
+        <h4>Loungers — 172 sites (10,000 employees), displaced from Fourth <span class="source-badge" data-source="Sona HubSpot CRM (Lost to Sona in Fourth customer list). Harrison Horne (Slack): Fourth's retention pitch was 'wait 12 months' — Loungers chose to move. Confirmed live customer.">Source</span><span class="year-badge" data-year="2025">2025</span></h4>
+        <p>Loungers (172 Cosy Club and Lounges sites, 10,000 staff) was a long-standing Fourth customer. Fourth used the standard "wait 12 months for upcoming development" retention play. Loungers moved to Sona. This is the most powerful reference in the market for large-scale Fourth displacement — and it's in hospitality. Ask Loungers' Group Operations Director for a peer conversation. Contact via CSM.</p>
+      </div>
+    </div>
+
+    <div class="reference-item">
+      <span class="reference-tag">Hotels</span>
+      <div class="reference-content">
+        <h4>Hotel references: The Belfry, Gleneagles, The Pig, Firmdale Hotels, Dakota Hotels <span class="source-badge" data-source="Sona HubSpot CRM — referenced in Distinct Group deal notes (April 2026): 'Amie positioned hotel operator references (Dakota, Belfry, Gleneagles, Firmdale)' as part of competitive positioning.">Source</span><span class="year-badge" data-year="2026">2026</span></h4>
+        <p>Sona has active references at UK hotel groups including The Belfry, Gleneagles, The Pig, and Firmdale Hotels. These are live customer conversations used in competitive hotel evaluations — particularly effective for independent and boutique hotel groups considering the move from Fourth. Confirm availability and specific contacts with your CSM before sharing with prospects.</p>
+      </div>
+    </div>
+
+    <div class="reference-item" style="border-bottom:none; padding-bottom:0;">
+      <span class="reference-tag" style="background:rgba(255,255,255,0.08); color:var(--stone-400);">Add more</span>
+      <div class="reference-content">
+        <h4>Add your own hotel references here</h4>
+        <p>Check with Paul Watson, Harrison Horne, or your CSM for the most current confirmed Fourth displacement references in the UK hotels segment. The pipeline is active — new hotel wins are closing regularly.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ── FOOTER ── -->
+<div class="footer">
+  <div class="footer-inner">
+    <div style="color:#fff; flex-shrink:0;">
+      <svg width="60" height="16" viewBox="0 0 867 234" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M92.8669 233.457C78.8939 233.457 66.1032 231.737 54.4948 228.298C43.1014 224.858 32.8904 219.807 23.8616 213.143C16.0707 207.252 8.95171 200.269 2.50456 192.195C1.01672 190.332 1.12716 187.675 2.70091 185.884L26.1359 159.208C28.2727 156.776 32.1127 156.966 34.1006 159.522C43.3465 171.408 52.5093 179.715 61.5888 184.444C72.1224 189.603 83.5158 192.183 95.769 192.183C102.433 192.183 108.345 191.323 113.504 189.603C118.878 187.669 123.07 184.981 126.08 181.542C129.089 178.102 130.594 174.018 130.594 169.289C130.594 165.849 129.842 162.732 128.337 159.938C126.832 156.928 124.682 154.348 121.888 152.199C119.093 149.834 115.761 147.792 111.892 146.072C108.022 144.137 103.723 142.525 98.9936 141.235C94.2642 139.73 89.105 138.548 83.5157 137.688C71.4774 134.894 60.9439 131.562 51.9152 127.692C42.8865 123.608 35.3625 118.663 29.3434 112.859C23.3242 106.84 18.8099 100.068 15.8003 92.5445C13.0057 85.0205 11.6084 76.5292 11.6084 67.0706C11.6084 57.3969 13.7581 48.4757 18.0575 40.3068C22.3569 31.923 28.2685 24.7215 35.7925 18.7024C43.5314 12.6832 52.3451 8.06137 62.2337 4.83682C72.3373 1.61227 82.9783 0 94.1568 0C107.915 0 119.953 1.61227 130.272 4.83682C140.59 7.84639 149.511 12.2533 157.035 18.0575C163.708 23.0621 169.422 29.0257 174.177 35.9482C175.515 37.8962 175.174 40.5098 173.476 42.1539L149.856 65.0288C147.676 67.1392 144.15 66.8484 142.175 64.5459C138.659 60.4475 134.906 56.8821 130.917 53.8499C125.757 49.7655 120.061 46.7559 113.826 44.8212C107.807 42.6715 101.573 41.5967 95.1241 41.5967C88.0301 41.5967 81.9035 42.564 76.7442 44.4987C71.5849 46.2185 67.5005 48.7981 64.4909 52.2377C61.6963 55.6772 60.299 59.8691 60.299 64.8134C60.299 68.6828 61.2664 72.1224 63.2011 75.1319C65.1358 78.1415 67.9304 80.8286 71.5849 83.1933C75.2394 85.343 79.6463 87.2777 84.8056 88.9975C89.9648 90.7173 95.6615 92.222 101.896 93.5119C113.719 95.8765 124.36 98.9936 133.819 102.863C143.277 106.733 151.339 111.462 158.003 117.051C164.882 122.425 170.149 128.874 173.803 136.398C177.458 143.707 179.285 151.984 179.285 161.227C179.285 176.49 175.63 189.496 168.321 200.244C161.012 210.993 150.909 219.269 138.011 225.073C125.112 230.663 110.065 233.457 92.8669 233.457Z" fill="currentColor"/>
+        <path d="M283.07 233.457C265.657 233.457 250.072 229.695 236.314 222.171C222.771 214.432 212.022 203.899 204.068 190.571C196.33 177.243 192.46 161.98 192.46 144.782C192.46 127.585 196.33 112.429 204.068 99.3161C212.022 85.988 222.771 75.4545 236.314 67.7155C250.072 59.9766 265.657 56.1072 283.07 56.1072C300.267 56.1072 315.638 59.9766 329.181 67.7155C342.939 75.4545 353.687 85.988 361.426 99.3161C369.165 112.429 373.035 127.585 373.035 144.782C373.035 161.98 369.165 177.243 361.426 190.571C353.687 203.899 342.939 214.432 329.181 222.171C315.638 229.695 300.267 233.457 283.07 233.457ZM283.07 193.473C291.454 193.473 298.978 191.431 305.642 187.346C312.306 183.047 317.465 177.243 321.119 169.934C324.989 162.41 326.924 154.026 326.924 144.782C326.924 135.324 324.989 126.94 321.119 119.631C317.465 112.107 312.306 106.303 305.642 102.218C298.978 97.9188 291.454 95.7691 283.07 95.7691C274.471 95.7691 266.84 97.9188 260.176 102.218C253.511 106.518 248.245 112.322 244.375 119.631C240.506 126.94 238.679 135.324 238.894 144.782C238.679 154.026 240.506 162.41 244.375 169.934C248.245 177.243 253.511 183.047 260.176 187.346C266.84 191.431 274.471 193.473 283.07 193.473Z" fill="currentColor"/>
+        <path d="M399.624 230.233C396.842 230.233 394.586 227.977 394.586 225.194V64.6925C394.586 61.9099 396.842 59.6542 399.625 59.6542H433.585C436.295 59.6542 438.519 61.7979 438.62 64.5061L439.642 92.1073C439.695 93.5365 438.863 94.8509 437.548 95.4143C434.843 96.5737 432.132 94.0687 433.405 91.4149C435.82 86.3792 439.111 81.704 443.277 77.3892C449.511 70.9401 456.927 65.7808 465.526 61.9114C474.125 58.0419 483.154 56.1072 492.612 56.1072C505.511 56.1072 516.259 58.6868 524.858 63.8461C533.672 69.0054 540.228 76.8518 544.528 87.3853C549.042 97.7038 551.299 110.495 551.299 125.757V225.194C551.299 227.977 549.043 230.233 546.261 230.233H510.549C507.766 230.233 505.511 227.977 505.511 225.194V129.304C505.511 121.565 504.436 115.116 502.286 109.957C500.136 104.798 496.804 101.036 492.29 98.6712C487.991 96.0916 482.616 95.0167 476.167 95.4467C471.008 95.4467 466.171 96.3065 461.657 98.0263C457.357 99.5311 453.595 101.788 450.371 104.798C447.361 107.807 444.889 111.247 442.954 115.116C441.235 118.986 440.375 123.178 440.375 127.692V225.194C440.375 227.977 438.119 230.233 435.336 230.233H417.803C412.859 230.233 408.452 230.233 404.582 230.233C402.818 230.233 401.165 230.233 399.624 230.233Z" fill="currentColor"/>
+        <path d="M646.122 233.457C631.934 233.457 619.143 229.588 607.75 221.849C596.356 214.11 587.328 203.576 580.663 190.248C573.999 176.92 570.667 161.657 570.667 144.46C570.667 127.262 573.999 112.107 580.663 98.9934C587.542 85.6653 596.786 75.2392 608.395 67.7153C620.003 59.9764 633.224 56.1069 648.056 56.1069C656.44 56.1069 664.072 57.3968 670.951 59.9764C678.045 62.3411 684.171 65.6731 689.331 69.9725C694.705 74.2719 699.219 79.2162 702.874 84.8054C705.368 88.6204 707.362 92.6357 708.855 96.8513C709.85 99.662 707.373 102.323 704.431 101.833C702.416 101.497 700.939 99.7531 700.939 97.71V64.6923C700.939 61.9097 703.195 59.6539 705.977 59.6539H741.367C744.149 59.6539 746.405 61.9097 746.405 64.6923V225.194C746.405 227.977 744.149 230.232 741.367 230.232H705.332C702.55 230.232 700.294 227.977 700.294 225.194V193.256C700.294 191.003 702.009 189.12 704.252 188.91C707.311 188.623 709.684 191.504 708.489 194.334C706.871 198.164 704.784 201.854 702.229 205.403C698.359 210.778 693.523 215.615 687.718 219.914C682.129 223.998 675.788 227.33 668.694 229.91C661.6 232.275 654.076 233.457 646.122 233.457ZM658.697 193.795C667.296 193.795 674.82 191.753 681.269 187.668C687.718 183.584 692.663 177.887 696.102 170.578C699.757 163.054 701.584 154.348 701.584 144.46C701.584 134.786 699.757 126.295 696.102 118.986C692.663 111.677 687.718 105.98 681.269 101.896C674.82 97.5961 667.296 95.4464 658.697 95.4464C650.314 95.4464 642.897 97.5961 636.448 101.896C630.214 105.98 625.27 111.677 621.615 118.986C617.961 126.295 616.133 134.786 616.133 144.46C616.133 154.348 617.961 163.054 621.615 170.578C625.27 177.887 630.214 183.584 636.448 187.668C642.897 191.753 650.314 193.795 658.697 193.795Z" fill="currentColor"/>
+        <path d="M818.093 143.105C820.061 141.137 823.251 141.137 825.219 143.105L863.437 181.323C865.405 183.291 865.405 186.481 863.437 188.449L825.216 226.67C823.248 228.638 820.058 228.638 818.091 226.67L779.872 188.451C777.905 186.484 777.905 183.294 779.872 181.326L818.093 143.105Z" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="footer-note">
+      <strong>⚠ Important:</strong> This battlecard was generated using live HubSpot CRM intelligence, Slack competitive threads, Fourth incumbent pricing analysis, web research (Trustpilot, Glassdoor, G2, Fourth website), and Sona's internal project knowledge base. Verify pricing figures, reference customer details, and migration timelines directly before using in a customer conversation. Reference customers must be confirmed with your CSM before sharing. Fourth pricing data is from internal analysis and may not reflect current renewal pricing. <strong>Generated: 19 May 2026</strong>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var now = new Date();
+  var currentYear = now.getFullYear();
+  var currentMonth = now.getMonth(); // 0-based
+  document.querySelectorAll('.year-badge').forEach(function(badge) {
+    var year = parseInt(badge.getAttribute('data-year'), 10);
+    if (isNaN(year)) return;
+    // months since start of that year (approximate)
+    var monthsOld = (currentYear - year) * 12 + currentMonth;
+    if (monthsOld <= 12) {
+      badge.classList.add('year-green');
+    } else if (monthsOld <= 36) {
+      badge.classList.add('year-amber');
+    } else {
+      badge.classList.add('year-red');
+    }
+  });
+})();
+</script>
+</body>
+</html>

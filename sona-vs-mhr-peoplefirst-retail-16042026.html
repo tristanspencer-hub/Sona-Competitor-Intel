@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sona Displacement Battlecard — MHR PeopleFirst | Retail | Mid-Market | v3.1</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --dark-teal: #021b25;
+  --lime: #d9f99d;
+  --lime-500: #84cc16;
+  --teal-600: #0d9488;
+  --sky-200: #bae6fd;
+  --sky-300: #7dd3fc;
+  --stone-50: #fafaf9;
+  --stone-100: #f5f5f4;
+  --stone-200: #e7e5e4;
+  --stone-300: #d6d3d0;
+  --stone-400: #a8a29e;
+  --stone-950: #1c1917;
+  --amber: #f59e0b;
+  --amber-50: #fffbeb;
+  --amber-100: #fef3c7;
+  --red-50: #fef2f2;
+  --red-100: #fee2e2;
+  --red-600: #dc2626;
+}
+
+body { font-family: 'Sora', sans-serif; font-weight: 300; background: var(--stone-50); color: var(--stone-950); font-size: 15px; line-height: 1.7; }
+.mono { font-family: 'IBM Plex Mono', monospace; }
+.page-wrap { max-width: 1100px; margin: 0 auto; padding: 0 32px 80px; }
+
+.header { background: var(--dark-teal); color: #fff; padding: 0 32px; }
+.header-inner { max-width: 1100px; margin: 0 auto; padding: 32px 0 36px; }
+.header-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; }
+.meta-tag { font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--dark-teal); background: var(--lime); padding: 4px 10px; border-radius: 4px; }
+.meta-tag.outline { background: transparent; color: var(--stone-300); border: 1px solid rgba(255,255,255,0.15); }
+.meta-tag.displacement { background: var(--amber); color: var(--dark-teal); }
+.print-btn { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; background: transparent; color: var(--stone-300); border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; padding: 8px 18px; cursor: pointer; }
+.print-btn:hover { color: #fff; border-color: rgba(255,255,255,0.5); }
+.header-title { display: flex; align-items: flex-start; gap: 40px; }
+.competitor-name { font-size: 3rem; font-weight: 700; color: #fff; line-height: 1; flex: 1; }
+.competitor-name span { color: var(--amber); }
+.header-stats { display: flex; gap: 32px; padding-top: 4px; }
+.stat-num { font-family: 'IBM Plex Mono', monospace; font-size: 1.75rem; font-weight: 600; color: var(--amber); display: block; line-height: 1; }
+.stat-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone-300); display: block; margin-top: 6px; }
+.header-subtitle { margin-top: 20px; font-size: 15px; font-weight: 300; color: var(--stone-300); line-height: 1.6; max-width: 680px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; }
+
+.mode-banner { background: var(--amber-50); border-bottom: 2px solid var(--amber); padding: 14px 32px; }
+.mode-banner-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+.mode-banner-icon { width: 20px; height: 20px; flex-shrink: 0; }
+.mode-banner-icon svg { display: block; width: 100%; height: 100%; stroke: var(--amber); fill: none; stroke-width: 1.5; }
+.mode-banner-text { font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; color: var(--stone-950); }
+.mode-banner-text strong { color: var(--amber); }
+
+.section-break { display: flex; align-items: center; gap: 20px; padding: 40px 0 28px; }
+.section-break hr { flex: 1; border: none; border-top: 2px dashed var(--stone-300); margin: 0; }
+.section-break span { font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--stone-400); white-space: nowrap; }
+
+.eyebrow { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.eyebrow svg { width: 12px; height: 12px; display: block; fill: var(--teal-600); flex-shrink: 0; }
+.eyebrow span { font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--teal-600); }
+
+.section-title { font-size: 1.375rem; font-weight: 600; color: var(--stone-950); margin-bottom: 20px; line-height: 1.2; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+.card { background: var(--stone-100); border: 1px solid var(--stone-200); border-radius: 4px; padding: 24px; }
+.card.dark { background: var(--dark-teal); border-color: rgba(255,255,255,0.08); color: #fff; }
+.card.amber-tint { background: var(--amber-50); border: 1px solid var(--amber); }
+.card-title { font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--stone-400); margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+.card.dark .card-title { color: var(--stone-300); }
+.card.amber-tint .card-title { color: var(--amber); }
+.card-title svg { display: block; width: 14px; height: 14px; flex-shrink: 0; }
+
+.pain-item { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--stone-200); }
+.pain-item:last-child { border-bottom: none; padding-bottom: 0; }
+.pain-severity { font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; flex-shrink: 0; margin-top: 2px; height: fit-content; }
+.pain-severity.high { background: var(--red-100); color: var(--red-600); }
+.pain-severity.med { background: var(--amber-100); color: #92400e; }
+.pain-content h4 { font-size: 14px; font-weight: 600; color: var(--stone-950); margin-bottom: 4px; }
+.pain-content p { font-size: 13px; font-weight: 300; color: var(--stone-950); line-height: 1.6; }
+.pain-source { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--stone-400); margin-top: 4px; }
+
+.trigger-item { display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.08); align-items: flex-start; }
+.trigger-item:last-child { border-bottom: none; padding-bottom: 0; }
+.trigger-icon { width: 20px; flex-shrink: 0; padding-top: 2px; }
+.trigger-icon svg { display: block; width: 16px; height: 16px; stroke: var(--lime); fill: none; stroke-width: 1.5; }
+.trigger-content h4 { font-size: 13px; font-weight: 500; color: #fff; margin-bottom: 2px; }
+.trigger-content p { font-size: 12px; font-weight: 300; color: var(--stone-300); line-height: 1.5; }
+
+.cost-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.cost-table th { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; padding: 10px 16px; text-align: left; border-bottom: 2px solid var(--stone-300); color: var(--stone-400); }
+.cost-table th.impact-col { color: var(--red-600); }
+.cost-table td { padding: 12px 16px; border-bottom: 1px solid var(--stone-200); vertical-align: top; line-height: 1.5; }
+.cost-table tr:last-child td { border-bottom: none; }
+.cost-table td:first-child { font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 500; color: var(--stone-950); width: 28%; }
+.cost-table td.impact { font-weight: 500; color: var(--red-600); }
+
+.timeline { display: flex; flex-direction: column; gap: 0; }
+.timeline-item { display: flex; gap: 20px; position: relative; }
+.timeline-left { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; width: 48px; }
+.timeline-dot { width: 12px; height: 12px; border-radius: 2px; background: var(--lime-500); flex-shrink: 0; margin-top: 4px; transform: rotate(45deg); }
+.timeline-line { width: 1px; flex: 1; background: var(--stone-200); margin: 4px 0; min-height: 20px; }
+.timeline-item:last-child .timeline-line { display: none; }
+.timeline-content { padding-bottom: 24px; flex: 1; }
+.timeline-week { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lime-500); margin-bottom: 4px; }
+.timeline-title { font-size: 14px; font-weight: 600; color: var(--stone-950); margin-bottom: 4px; }
+.timeline-desc { font-size: 13px; font-weight: 300; color: var(--stone-950); line-height: 1.6; }
+
+.stakeholder-block { border: 1px solid var(--stone-200); border-radius: 4px; margin-bottom: 12px; overflow: hidden; }
+.stakeholder-header { background: var(--stone-100); padding: 12px 18px; display: flex; align-items: center; gap: 12px; }
+.stakeholder-role { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dark-teal); background: var(--sky-200); padding: 3px 10px; border-radius: 4px; }
+.stakeholder-concern { font-size: 13px; font-weight: 500; color: var(--stone-950); }
+.stakeholder-response { padding: 14px 18px; font-size: 13px; font-weight: 300; color: var(--stone-950); line-height: 1.65; border-top: 1px solid var(--stone-200); display: flex; gap: 12px; }
+.response-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal-600); background: #ccfbf1; padding: 2px 7px; border-radius: 4px; flex-shrink: 0; margin-top: 1px; height: fit-content; }
+
+.intel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.intel-item { padding: 16px 18px; background: var(--stone-100); border: 1px solid var(--stone-200); border-radius: 4px; }
+.intel-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone-400); margin-bottom: 6px; }
+.intel-value { font-size: 13px; font-weight: 400; color: var(--stone-950); line-height: 1.55; }
+
+.reference-item { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.08); align-items: flex-start; }
+.reference-item:last-child { border-bottom: none; padding-bottom: 0; }
+.reference-tag { font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(217,249,157,0.15); color: var(--lime); padding: 3px 8px; border-radius: 4px; flex-shrink: 0; margin-top: 2px; height: fit-content; }
+.reference-content h4 { font-size: 13px; font-weight: 500; color: #fff; margin-bottom: 3px; }
+.reference-content p { font-size: 12px; font-weight: 300; color: var(--stone-300); line-height: 1.5; }
+
+.footer { background: var(--dark-teal); color: var(--stone-300); padding: 28px 32px; margin-top: 60px; }
+.footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 32px; }
+.footer-note { font-family: 'IBM Plex Mono', monospace; font-size: 11px; line-height: 1.7; color: var(--stone-400); flex: 1; }
+.footer-note strong { color: var(--stone-300); }
+
+.source-badge { font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--stone-400); border: 1px solid var(--stone-300); border-radius: 3px; padding: 1px 5px; cursor: help; position: relative; display: inline-block; vertical-align: middle; margin-left: 6px; white-space: nowrap; user-select: none; }
+.source-badge::before { content: ''; position: absolute; bottom: calc(100% + 2px); left: 50%; transform: translateX(-50%); border: 5px solid transparent; border-top-color: var(--dark-teal); opacity: 0; pointer-events: none; transition: opacity 0.15s; z-index: 101; }
+.source-badge::after { content: attr(data-source); position: absolute; bottom: calc(100% + 12px); left: 50%; transform: translateX(-50%); background: var(--dark-teal); color: var(--stone-200); font-size: 11px; font-weight: 400; letter-spacing: 0.02em; text-transform: none; padding: 7px 12px; border-radius: 4px; opacity: 0; pointer-events: none; transition: opacity 0.15s; z-index: 100; width: max-content; max-width: 260px; white-space: normal; text-align: left; line-height: 1.5; }
+.source-badge:hover::after, .source-badge:hover::before { opacity: 1; }
+
+.year-badge { font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600; letter-spacing: 0.08em; border-radius: 3px; padding: 1px 5px; vertical-align: middle; margin-left: 3px; display: inline-block; cursor: default; }
+.year-green { background: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; }
+.year-amber { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+.year-red   { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+
+.pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.pricing-card { border-radius: 4px; overflow: hidden; border: 1px solid var(--stone-200); }
+.pricing-card.sona-pricing { border-color: var(--teal-600); }
+.pricing-card-header { padding: 16px 20px; display: flex; align-items: center; gap: 12px; }
+.sona-pricing .pricing-card-header { background: var(--dark-teal); }
+.comp-pricing .pricing-card-header { background: var(--stone-100); border-bottom: 1px solid var(--stone-200); }
+.pricing-vendor-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; padding: 3px 10px; border-radius: 4px; }
+.sona-pricing .pricing-vendor-label { background: var(--lime); color: var(--dark-teal); }
+.comp-pricing .pricing-vendor-label { background: var(--stone-200); color: var(--stone-950); }
+.pricing-tier-name { font-size: 13px; font-weight: 600; }
+.sona-pricing .pricing-tier-name { color: #fff; }
+.comp-pricing .pricing-tier-name { color: var(--stone-950); }
+.pricing-rows { padding: 4px 20px 16px; }
+.pricing-row { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--stone-200); font-size: 13px; gap: 16px; }
+.pricing-row:last-child { border-bottom: none; }
+.pricing-row-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--stone-400); flex-shrink: 0; }
+.pricing-row-value { font-weight: 500; color: var(--stone-950); text-align: right; font-size: 13px; }
+.sona-pricing .pricing-row-value { font-weight: 600; color: var(--teal-600); }
+.pricing-note { background: var(--stone-100); border: 1px solid var(--stone-200); border-radius: 4px; padding: 12px 16px; display: flex; align-items: flex-start; gap: 12px; font-size: 12px; font-weight: 300; color: var(--stone-950); line-height: 1.6; }
+.pricing-note-label { font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; background: var(--stone-200); color: var(--stone-950); padding: 2px 7px; border-radius: 3px; flex-shrink: 0; margin-top: 2px; }
+
+.customer-roster { display: flex; flex-direction: column; gap: 0; }
+.customer-sector-group { margin-bottom: 16px; }
+.customer-sector-group:last-child { margin-bottom: 0; }
+.customer-sector-heading { font-family: 'IBM Plex Mono', monospace; font-size: 9px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--stone-400); margin-bottom: 8px; }
+.customer-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.customer-chip { font-family: 'Sora', sans-serif; font-size: 12px; font-weight: 500; color: var(--stone-950); background: #fff; border: 1px solid var(--stone-200); border-left: 3px solid var(--stone-300); border-radius: 4px; padding: 4px 10px; white-space: nowrap; }
+.customer-chip.retail { border-left-color: var(--lime-500); }
+.customer-chip.care { border-left-color: var(--sky-300); }
+.customer-chip.pubsec { border-left-color: #6366f1; }
+.customer-chip.no-data { color: var(--stone-400); background: var(--stone-50); border-style: dashed; border-left-style: dashed; font-style: italic; }
+.customer-roster-note { font-size: 11px; font-weight: 300; color: var(--stone-400); line-height: 1.6; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--stone-200); }
+
+.warning-box { background: var(--red-50); border: 1px solid var(--red-600); border-radius: 4px; padding: 16px 20px; margin-bottom: 20px; font-size: 13px; line-height: 1.6; }
+.warning-box strong { color: var(--red-600); }
+
+@media print {
+  .print-btn { display: none !important; }
+  body { font-size: 12px; background: #fff !important; }
+  .page-wrap { padding: 0 16px 40px; }
+  .header, .mode-banner, .card.dark, .card.amber-tint, .footer { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .card, .pain-item, .trigger-item, .stakeholder-block, tr, .timeline-item { page-break-inside: avoid; }
+  .source-badge::after, .source-badge::before { display: none; }
+  .year-badge { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-inner">
+    <div class="header-top">
+      <div style="display:inline-flex; align-items:center; gap:10px;">
+        <div style="color:#ffffff;">
+          <svg width="80" height="22" viewBox="0 0 867 234" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M92.8669 233.457C78.8939 233.457 66.1032 231.737 54.4948 228.298C43.1014 224.858 32.8904 219.807 23.8616 213.143C16.0707 207.252 8.95171 200.269 2.50456 192.195C1.01672 190.332 1.12716 187.675 2.70091 185.884L26.1359 159.208C28.2727 156.776 32.1127 156.966 34.1006 159.522C43.3465 171.408 52.5093 179.715 61.5888 184.444C72.1224 189.603 83.5158 192.183 95.769 192.183C102.433 192.183 108.345 191.323 113.504 189.603C118.878 187.669 123.07 184.981 126.08 181.542C129.089 178.102 130.594 174.018 130.594 169.289C130.594 165.849 129.842 162.732 128.337 159.938C126.832 156.928 124.682 154.348 121.888 152.199C119.093 149.834 115.761 147.792 111.892 146.072C108.022 144.137 103.723 142.525 98.9936 141.235C94.2642 139.73 89.105 138.548 83.5157 137.688C71.4774 134.894 60.9439 131.562 51.9152 127.692C42.8865 123.608 35.3625 118.663 29.3434 112.859C23.3242 106.84 18.8099 100.068 15.8003 92.5445C13.0057 85.0205 11.6084 76.5292 11.6084 67.0706C11.6084 57.3969 13.7581 48.4757 18.0575 40.3068C22.3569 31.923 28.2685 24.7215 35.7925 18.7024C43.5314 12.6832 52.3451 8.06137 62.2337 4.83682C72.3373 1.61227 82.9783 0 94.1568 0C107.915 0 119.953 1.61227 130.272 4.83682C140.59 7.84639 149.511 12.2533 157.035 18.0575C163.708 23.0621 169.422 29.0257 174.177 35.9482C175.515 37.8962 175.174 40.5098 173.476 42.1539L149.856 65.0288C147.676 67.1392 144.15 66.8484 142.175 64.5459C138.659 60.4475 134.906 56.8821 130.917 53.8499C125.757 49.7655 120.061 46.7559 113.826 44.8212C107.807 42.6715 101.573 41.5967 95.1241 41.5967C88.0301 41.5967 81.9035 42.564 76.7442 44.4987C71.5849 46.2185 67.5005 48.7981 64.4909 52.2377C61.6963 55.6772 60.299 59.8691 60.299 64.8134C60.299 68.6828 61.2664 72.1224 63.2011 75.1319C65.1358 78.1415 67.9304 80.8286 71.5849 83.1933C75.2394 85.343 79.6463 87.2777 84.8056 88.9975C89.9648 90.7173 95.6615 92.222 101.896 93.5119C113.719 95.8765 124.36 98.9936 133.819 102.863C143.277 106.733 151.339 111.462 158.003 117.051C164.882 122.425 170.149 128.874 173.803 136.398C177.458 143.707 179.285 151.984 179.285 161.227C179.285 176.49 175.63 189.496 168.321 200.244C161.012 210.993 150.909 219.269 138.011 225.073C125.112 230.663 110.065 233.457 92.8669 233.457Z" fill="currentColor"/>
+            <path d="M283.07 233.457C265.657 233.457 250.072 229.695 236.314 222.171C222.771 214.432 212.022 203.899 204.068 190.571C196.33 177.243 192.46 161.98 192.46 144.782C192.46 127.585 196.33 112.429 204.068 99.3161C212.022 85.988 222.771 75.4545 236.314 67.7155C250.072 59.9766 265.657 56.1072 283.07 56.1072C300.267 56.1072 315.638 59.9766 329.181 67.7155C342.939 75.4545 353.687 85.988 361.426 99.3161C369.165 112.429 373.035 127.585 373.035 144.782C373.035 161.98 369.165 177.243 361.426 190.571C353.687 203.899 342.939 214.432 329.181 222.171C315.638 229.695 300.267 233.457 283.07 233.457ZM283.07 193.473C291.454 193.473 298.978 191.431 305.642 187.346C312.306 183.047 317.465 177.243 321.119 169.934C324.989 162.41 326.924 154.026 326.924 144.782C326.924 135.324 324.989 126.94 321.119 119.631C317.465 112.107 312.306 106.303 305.642 102.218C298.978 97.9188 291.454 95.7691 283.07 95.7691C274.471 95.7691 266.84 97.9188 260.176 102.218C253.511 106.518 248.245 112.322 244.375 119.631C240.506 126.94 238.679 135.324 238.894 144.782C238.679 154.026 240.506 162.41 244.375 169.934C248.245 177.243 253.511 183.047 260.176 187.346C266.84 191.431 274.471 193.473 283.07 193.473Z" fill="currentColor"/>
+            <path d="M399.624 230.233C396.842 230.233 394.586 227.977 394.586 225.194V64.6925C394.586 61.9099 396.842 59.6542 399.625 59.6542H433.585C436.295 59.6542 438.519 61.7979 438.62 64.5061L439.642 92.1073C439.695 93.5365 438.863 94.8509 437.548 95.4143C434.843 96.5737 432.132 94.0687 433.405 91.4149C435.82 86.3792 439.111 81.704 443.277 77.3892C449.511 70.9401 456.927 65.7808 465.526 61.9114C474.125 58.0419 483.154 56.1072 492.612 56.1072C505.511 56.1072 516.259 58.6868 524.858 63.8461C533.672 69.0054 540.228 76.8518 544.528 87.3853C549.042 97.7038 551.299 110.495 551.299 125.757V225.194C551.299 227.977 549.043 230.233 546.261 230.233H510.549C507.766 230.233 505.511 227.977 505.511 225.194V129.304C505.511 121.565 504.436 115.116 502.286 109.957C500.136 104.798 496.804 101.036 492.29 98.6712C487.991 96.0916 482.616 95.0167 476.167 95.4467C471.008 95.4467 466.171 96.3065 461.657 98.0263C457.357 99.5311 453.595 101.788 450.371 104.798C447.361 107.807 444.889 111.247 442.954 115.116C441.235 118.986 440.375 123.178 440.375 127.692V225.194C440.375 227.977 438.119 230.233 435.336 230.233H399.624Z" fill="currentColor"/>
+            <path d="M646.122 233.457C631.934 233.457 619.143 229.588 607.75 221.849C596.356 214.11 587.328 203.576 580.663 190.248C573.999 176.92 570.667 161.657 570.667 144.46C570.667 127.262 573.999 112.107 580.663 98.9934C587.542 85.6653 596.786 75.2392 608.395 67.7153C620.003 59.9764 633.224 56.1069 648.056 56.1069C656.44 56.1069 664.072 57.3968 670.951 59.9764C678.045 62.3411 684.171 65.6731 689.331 69.9725C694.705 74.2719 699.219 79.2162 702.874 84.8054V64.6923C702.874 61.9097 705.13 59.6539 707.912 59.6539H743.302C746.084 59.6539 748.34 61.9097 748.34 64.6923V225.194C748.34 227.977 746.084 230.232 743.302 230.232H707.267C704.485 230.232 702.229 227.977 702.229 225.194V205.403C698.359 210.778 693.523 215.615 687.718 219.914C682.129 223.998 675.788 227.33 668.694 229.91C661.6 232.275 654.076 233.457 646.122 233.457ZM658.697 193.795C667.296 193.795 674.82 191.753 681.269 187.668C687.718 183.584 692.663 177.887 696.102 170.578C699.757 163.054 701.584 154.348 701.584 144.46C701.584 134.786 699.757 126.295 696.102 118.986C692.663 111.677 687.718 105.98 681.269 101.896C674.82 97.5961 667.296 95.4464 658.697 95.4464C650.314 95.4464 642.897 97.5961 636.448 101.896C630.214 105.98 625.27 111.677 621.615 118.986C617.961 126.295 616.133 134.786 616.133 144.46C616.133 154.348 617.961 163.054 621.615 170.578C625.27 177.887 630.214 183.584 636.448 187.668C642.897 191.753 650.314 193.795 658.697 193.795Z" fill="currentColor"/>
+            <path d="M818.093 143.105C820.061 141.137 823.251 141.137 825.219 143.105L863.437 181.323C865.405 183.291 865.405 186.481 863.437 188.449L825.216 226.67C823.248 228.638 820.058 228.638 818.091 226.67L779.872 188.451C777.905 186.484 777.905 183.294 779.872 181.326L818.093 143.105Z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div style="width:1px; height:20px; background:rgba(255,255,255,0.2);"></div>
+        <span style="font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:0.15em; text-transform:uppercase; color:var(--stone-400);">Battlecard</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span class="meta-tag displacement">&#9889; Displacement</span>
+          <span class="meta-tag">Retail</span>
+          <span class="meta-tag">Mid-Market</span>
+          <span class="meta-tag outline">Incumbent / Lock-in Risk</span>
+        </div>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:var(--stone-400);">v3.1</span>
+        <button class="print-btn" onclick="window.print()">&#10000; Print / PDF</button>
+      </div>
+    </div>
+
+    <div class="header-title">
+      <div class="competitor-name">Displacing <span>MHR PeopleFirst</span></div>
+      <div class="header-stats">
+        <div>
+          <span class="stat-num">3–5yr</span>
+          <span class="stat-label">Typical contract</span>
+        </div>
+        <div>
+          <span class="stat-num">75%</span>
+          <span class="stat-label">Early exit penalty</span>
+        </div>
+        <div>
+          <span class="stat-num">6–10wk</span>
+          <span class="stat-label">Sona migration</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-subtitle">
+      This prospect is on MHR iTrent or being migrated to PeopleFirst. MHR is actively pushing iTrent customers onto PeopleFirst — and offering it free to lock them in on scheduling. The problem: PeopleFirst WFM is not built for retail demand scheduling. The goal is to surface what they are actually signing up for, and make switching to Sona feel safe — before the PeopleFirst contract is signed.
+    </div>
+  </div>
+</div>
+
+<!-- MODE BANNER -->
+<div class="mode-banner">
+  <div class="mode-banner-inner">
+    <div class="mode-banner-icon">
+      <svg viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+    </div>
+    <div class="mode-banner-text">
+      <strong>Displacement mode — time-sensitive:</strong> MHR is offering PeopleFirst free to replace iTrent. If the prospect signs before evaluating Sona for scheduling, the window closes for 3–5 years. Lead with what PeopleFirst WFM cannot do, not what it can.
+    </div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="page-wrap">
+
+  <!-- ⚡ TOP PRIORITIES -->
+  <div class="section-break"><hr><span>Situation at a glance</span></div>
+
+  <div class="grid-2" style="margin-bottom: 24px;">
+    <div class="card amber-tint">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.5"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+        Top 3 Risks
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; gap:10px;"><span style="color:var(--red-600); font-weight:700; flex-shrink:0;">1.</span><span><strong>Free PeopleFirst offer creates a 5-year lock-in on scheduling before they evaluate Sona.</strong> MHR is offering PeopleFirst to existing iTrent customers at no incremental cost. Retail buyers are treating "free" as a reason not to look. This is the primary conversion risk. <span class="source-badge" data-source="Jollyes deal — #sales-jollyes Slack, April 2026">Slack</span><span class="year-badge" data-year="2026">2026</span></span></div>
+        <div style="display:flex; gap:10px;"><span style="color:var(--red-600); font-weight:700; flex-shrink:0;">2.</span><span><strong>PeopleFirst HR/ATS/LMS can impress in demos.</strong> Buyers who encounter PeopleFirst's employee experience layer for the first time may be wowed — especially if scheduling depth is not specifically tested. Thomas (Sona AE) flagged this as a "big risk" in the FitzRoy deal (March 2026). <span class="source-badge" data-source="Thomas, #sales-pipeline Slack, March 2026">Slack</span><span class="year-badge" data-year="2026">2026</span></span></div>
+        <div style="display:flex; gap:10px;"><span style="color:var(--red-600); font-weight:700; flex-shrink:0;">3.</span><span><strong>75% early termination charge locks prospects mid-contract.</strong> Once signed, MHR will weaponise this. Displacement almost exclusively happens at renewal. <span class="source-badge" data-source="MHR MSA — confirmed in prior Sona deal intelligence (March 2026 battlecard)">Notion</span><span class="year-badge" data-year="2026">2026</span></span></div>
+      </div>
+    </div>
+    <div class="card" style="border-color: var(--lime-500);">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--lime-500)" stroke-width="1.5"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
+        Top 3 Opportunities
+      </div>
+      <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:10px;">
+        <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:700; flex-shrink:0;">1.</span><span><strong>PeopleFirst WFM has no demand-driven scheduling.</strong> Andrew Crooks (Jollyes Head of Transformation) confirmed: "People First lacks a proper demand-generating tool" — it is "basic scheduling functionality (glorified spreadsheet)." He remained fully bought in on Sona after a head-to-head comparison in March 2026. <span class="source-badge" data-source="Jollyes deal — #sales-jollyes Slack, April 2026">Slack</span><span class="year-badge" data-year="2026">2026</span></span></div>
+        <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:700; flex-shrink:0;">2.</span><span><strong>Sona integrates with MHR iTrent in production today.</strong> No HR disruption required. Affinity Trust and Salutem run MHR iTrent + Sona simultaneously. This removes the biggest objection: "we'd have to replace everything." <span class="source-badge" data-source="Sona product integration docs — Notion, December 2025">Notion</span><span class="year-badge" data-year="2025">2025</span></span></div>
+        <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:700; flex-shrink:0;">3.</span><span><strong>Retail WFM is not MHR's home turf.</strong> MHR's 1,500-customer base is overwhelmingly NHS, local government, and education. No named UK retail PeopleFirst customers in public sources. Sona has Paul UK (retail) in production and Jollyes (120+ stores) in active evaluation. <span class="source-badge" data-source="MHR website, web search, Sona deal records — April 2026">Web</span><span class="year-badge" data-year="2026">2026</span></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card amber-tint" style="margin-bottom: 0;">
+    <div class="card-title">
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+      Next Best Actions
+    </div>
+    <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:8px;">
+      <div style="display:flex; gap:10px;"><span style="color:var(--amber); font-weight:700; flex-shrink:0;">&#9312;</span><span><strong>Find out when PeopleFirst contract signature is expected.</strong> If imminent, escalate immediately. If 30–90 days out, you have a window. Ask: "Have you committed to PeopleFirst for scheduling, or is that still being decided?" (Jollyes: "Need to decide on rostering solution before People First contract signing.")</span></div>
+      <div style="display:flex; gap:10px;"><span style="color:var(--amber); font-weight:700; flex-shrink:0;">&#9313;</span><span><strong>Run the scheduling demo landmine.</strong> Ask MHR to demo PeopleFirst doing demand-driven scheduling from their sales/footfall/IPT data. Ask them to show budget-to-rota visibility and real-time labour cost tracking. If they cannot demo it, that is your win.</span></div>
+      <div style="display:flex; gap:10px;"><span style="color:var(--amber); font-weight:700; flex-shrink:0;">&#9314;</span><span><strong>Position Sona as alongside MHR, not replacing it.</strong> Sona + MHR iTrent is a live integration in production. HR and payroll stay in MHR. Sona handles scheduling and T&A. This removes the "we'd have to switch everything" objection and makes a decision to trial Sona a low-risk move.</span></div>
+    </div>
+  </div>
+
+  <!-- WHY ORGANISATIONS LEAVE -->
+  <div class="section-break"><hr><span>Why organisations leave MHR iTrent / avoid locking into PeopleFirst WFM</span></div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+        Verified pain points — retail operators on MHR
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity high">High</span>
+        <div class="pain-content">
+          <h4>PeopleFirst WFM is a glorified spreadsheet <span class="source-badge" data-source="Jollyes deal — Andrew Crooks (Head of Transformation): 'People First lacks proper demand-generating tool. Basic scheduling functionality.' #sales-jollyes Slack, April 2026">Slack</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>PeopleFirst's scheduling module automates manual roster entry but has no demand-driven forecasting from sales, footfall, or IPT data. Managers continue building schedules from habit and intuition, not data. The result: labour deployed inconsistently across stores, with no central control over peak-period coverage.</p>
+          <div class="pain-source">Source: Jollyes evaluation, #sales-jollyes Slack, April 2026 — Andrew Crooks, Head of Transformation</div>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity high">High</span>
+        <div class="pain-content">
+          <h4>No real-time labour cost vs revenue visibility <span class="source-badge" data-source="Gong recording shared by Joey Higham — Together Trust MHR iTrent demo, March 2026. Budget figures exist in iTrent but disconnected from rota.">Slack</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Budget figures sit in MHR but there is no way for managers to see how their rostering decisions track against budget in real time. Managers overschedule by default — covering for uncertainty rather than demand. At Jollyes, labour is under-allocated by ~33% at peak periods (Fri/Sat/Sun, lunchtimes) because there is no real adherence to the intended labour model.</p>
+          <div class="pain-source">Source: Gong recording, Together Trust + iTrent demo, Joey Higham, #competitor-universe, March 2026</div>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity high">High</span>
+        <div class="pain-content">
+          <h4>No standard API — integration requires custom dev <span class="source-badge" data-source="Jollyes deal: 'No standard API connection available. Requires custom development work. MHR has bad experience with previous integrations.' #sales-jollyes Slack, April 2026">Slack</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>PeopleFirst claims open APIs on its website but in practice offers no standard API connection for scheduling integration. Custom development is required. MHR's track record on integrations is poor — acknowledged internally at Jollyes. This means integrating PeopleFirst with POS, payroll, and HR data flows is a project risk, not a given.</p>
+          <div class="pain-source">Source: #sales-jollyes Slack, April 2026</div>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity med">Med</span>
+        <div class="pain-content">
+          <h4>Managers still work manually — no clock-in/out <span class="source-badge" data-source="Jollyes deal: managers manually create schedules on paper then input digitally. No clock in/out system. Granola Jollyes notes, Feb/March 2026.">Granola</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>At Jollyes (120+ stores on MHR iTrent), managers manually create schedules on paper then input them digitally. There is no clock-in/out — pay runs from schedule. Adding clock-in/out via Sona alone delivers ~2% immediate labour savings from accurate time capture.</p>
+          <div class="pain-source">Source: Granola — Jollyes discovery calls, Feb/March 2026</div>
+        </div>
+      </div>
+
+      <div class="pain-item">
+        <span class="pain-severity med">Med</span>
+        <div class="pain-content">
+          <h4>Payroll reporting loses shift-level detail <span class="source-badge" data-source="MHR iTrent Gong demo (Together Trust, March 2026): pay slip breakdown inadequate — enhanced/bank holiday shifts lose detail after payroll processing. Custom Power BI workaround required.">Slack</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Once rostered time converts to pay elements in MHR, it loses detail about whether shifts were enhanced, standard, or bank holiday. Managers cannot self-serve payroll queries. Together Trust built a custom Power BI dashboard and PDF distribution process just so staff could understand their pay.</p>
+          <div class="pain-source">Source: Gong recording — Together Trust, Joey Higham, #competitor-universe, March 2026</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SWITCHING TRIGGERS -->
+    <div class="card dark">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d9f99d" stroke-width="1.5" style="width:14px;height:14px;display:block;"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        Switching triggers — watch for these signals
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>PeopleFirst contract signing imminent &#x26A0;&#xFE0F; <span class="source-badge" data-source="Jollyes: 'Need to decide on rostering solution before People First contract signing.' Granola, 2026.">Granola</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>The window before PeopleFirst signature is the highest-urgency trigger. Once signed — especially with scheduling included — the door closes for 3–5 years. Ask the question directly: "Have you committed to PeopleFirst for scheduling yet, or is that still under evaluation?"</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>MHR offering PeopleFirst free at iTrent renewal <span class="source-badge" data-source="Jollyes: 'MHR offering People First system for free (replacing iTrent). 7–9 month transition timeline expected.' #sales-jollyes Slack, April 2026.">Slack</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>MHR is aggressively pushing its 1,500 iTrent customers onto PeopleFirst — sometimes at no incremental cost. This creates a market evaluation moment at every renewal. The 7–9 month transition period is a window to land Sona on WFM before PeopleFirst stabilises.</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>New transformation or retail director joining <span class="source-badge" data-source="Jollyes: new Director of Supply Chain & Retail (David Stokes) starting May 2026. New leadership is not attached to MHR and incentivised to show improvements.">Slack</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>New leadership often audits the tech stack in the first 90 days. They are not emotionally attached to the incumbent and are incentivised to show they have improved things. At Jollyes, the incoming retail director is specifically flagged as an opportunity.</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>Estate scale-up — new sites or acquisition <span class="source-badge" data-source="Jollyes scaling from 120 to 250+ stores. MHR's WFM gaps become more visible as cross-site complexity grows.">Slack</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Scaling from 50 to 150+ sites exposes the limits of schedule-by-spreadsheet. Labour model inconsistency, cross-site reporting gaps, and peak-period staffing failures become harder to ignore. This is when operators realise PeopleFirst WFM will not scale with them.</p>
+        </div>
+      </div>
+
+      <div class="trigger-item">
+        <div class="trigger-icon"><svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div class="trigger-content">
+          <h4>Revenue gap frustration — weekend and peak under-staffing <span class="source-badge" data-source="Jollyes business case: ~5% LFL revenue upside from better weekend/peak scheduling. Labour under-allocated ~33% at peak periods. Granola, 2026.">Granola</span><span class="year-badge" data-year="2026">2026</span></h4>
+          <p>Where MHR customers have no demand-driven scheduling, peak-period staffing is suboptimal. At Jollyes, the business case projects ~5% like-for-like revenue uplift from Sona's demand-based scheduling of weekends and lunchtimes. This is the commercial hook for Finance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KNOWN CUSTOMERS -->
+  <div class="section-break"><hr><span>Organisations on MHR iTrent or considering PeopleFirst</span></div>
+
+  <div class="card" style="margin-bottom: 4px;">
+    <div class="card-title">
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-400)" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      Known MHR customers — retail displacement targets &amp; deal signals
+      <span class="source-badge" data-source="Sona HubSpot CRM, Slack deal channels, Notion battlecard intelligence — April 2026">HubSpot</span><span class="year-badge" data-year="2026">2026</span>
+    </div>
+
+    <div class="customer-roster">
+      <div class="customer-sector-group">
+        <div class="customer-sector-heading">Retail — active Sona deals (MHR incumbent)</div>
+        <div class="customer-chips">
+          <span class="customer-chip retail">Jollyes (120+ stores — MHR iTrent incumbent, considering PeopleFirst for scheduling. Andrew Crooks pro-Sona. &#x1F534; Time-sensitive.)</span>
+        </div>
+      </div>
+      <div class="customer-sector-group">
+        <div class="customer-sector-heading">Retail — displacement prospects (MHR signals in pipeline)</div>
+        <div class="customer-chips">
+          <span class="customer-chip retail">Holland &amp; Barrett (~5,000 retail staff — Fourth incumbent, MHR not direct comp but ERP/HCM framing noted)</span>
+          <span class="customer-chip retail no-data">[Add from live HubSpot search — retail accounts with MHR in stack]</span>
+        </div>
+      </div>
+      <div class="customer-sector-group">
+        <div class="customer-sector-heading">Social Care — MHR active in pipeline (cross-reference)</div>
+        <div class="customer-chips">
+          <span class="customer-chip care">Achieve Together (Sona incumbent — MHR as competition on new deal)</span>
+          <span class="customer-chip care">CareTech (5,000 staff — MHR/Deputy shortlisted)</span>
+          <span class="customer-chip care">Leonard Cheshire (Sona incumbent — MHR on HR &amp; payroll upsell)</span>
+          <span class="customer-chip care">Together Trust (MHR iTrent incumbent — contract ends late 2027)</span>
+          <span class="customer-chip care">Camphill Village Trust (MHR still in the business)</span>
+        </div>
+      </div>
+      <div class="customer-sector-group">
+        <div class="customer-sector-heading">MHR PeopleFirst — typical base (not retail)</div>
+        <div class="customer-chips">
+          <span class="customer-chip pubsec">Local Government</span>
+          <span class="customer-chip pubsec">NHS &amp; Public Sector</span>
+          <span class="customer-chip pubsec">Education</span>
+          <span class="customer-chip pubsec">Charities / Social Care</span>
+          <span class="customer-chip no-data">No named UK retail PeopleFirst logos found in public sources</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="customer-roster-note">
+      &#128161; MHR&#39;s retail positioning is aspirational — their 1,500-customer base is overwhelmingly public sector. In retail evaluation calls, this is a credibility gap. Ask them for named retail references before a contract is signed.
+    </div>
+  </div>
+
+  <!-- COST OF STAYING -->
+  <div class="section-break"><hr><span>The cost of staying on MHR PeopleFirst WFM</span></div>
+
+  <div class="eyebrow">
+    <svg viewBox="-3 0 90 90"><path d="M38.093 3.106C40.06 1.138 43.25 1.138 45.218 3.106L83.436 41.324C85.404 43.292 85.404 46.482 83.436 48.449L45.215 86.671C43.247 88.638 40.057 88.638 38.09 86.671L-0.129 48.452C-2.096 46.485 -2.096 43.295 -0.129 41.327L38.093 3.106Z"/></svg>
+    <span>Use this to quantify inaction — adapt figures to the prospect's estate</span>
+  </div>
+
+  <table class="cost-table">
+    <thead>
+      <tr>
+        <th>Pain area</th>
+        <th>What it costs them today</th>
+        <th class="impact-col">Estimated annual impact <span class="source-badge" data-source="Figures based on Jollyes deal business case, Sona customer data and industry benchmarks — model against prospect's actual payroll/revenue figures">Source</span><span class="year-badge" data-year="2026">2026</span></th>
+        <th>How Sona fixes it</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Revenue gap — peak under-staffing</td>
+        <td>No demand-driven scheduling means peak periods (weekends, lunchtimes) are routinely under-staffed. At Jollyes, labour under-allocated by ~33% at peak. Customers leave, transactions are missed, items-per-transaction falls.</td>
+        <td class="impact">~5% LFL revenue upside from correcting peak staffing. On £50M revenue estate = £2.5M/yr opportunity</td>
+        <td>Sona forecasts demand from transaction, revenue and footfall data. Sona auto-schedules to match. Real-time visibility confirms deployment vs model during the shift.</td>
+      </tr>
+      <tr>
+        <td>Labour overspend — no cost visibility</td>
+        <td>Budget figures exist in MHR but are disconnected from the rota. Managers overschedule to cover uncertainty. No live cost tracker per store or per shift.</td>
+        <td class="impact">1–2% of labour budget wasted on unnecessary overscheduling. On £10M labour spend = £100–200k/yr</td>
+        <td>Live labour cost dashboard per store and across estate. Budget-to-rota link built in. Managers see cost impact before publishing the rota.</td>
+      </tr>
+      <tr>
+        <td>Time capture — no clock-in/out</td>
+        <td>Pay runs from schedule, not from actual attendance. Short-shifts, no-shows, and ad hoc changes are not captured accurately. Payroll reflects the plan, not reality.</td>
+        <td class="impact">~2% immediate labour savings from geofenced clock-in/out alone. On £10M labour spend = £200k/yr</td>
+        <td>Sona geofenced clock-in/out on mobile. Actual vs scheduled hours flagged in real time. Payroll receives accurate actuals, not scheduled hours.</td>
+      </tr>
+      <tr>
+        <td>Payroll query overhead</td>
+        <td>Pay slip detail is lost after MHR processing. Managers and staff cannot self-serve pay queries. HR team handles corrections manually each pay run.</td>
+        <td class="impact">~3–5hrs/week across HR/payroll team. At mid-market scale = £8–15k/yr in staff time</td>
+        <td>Sona Pay time-to-gross with full audit trail. Shift-level pay detail retained. 99% payroll query reduction demonstrated at Salutem (3,000 staff).</td>
+      </tr>
+      <tr>
+        <td>Lock-in risk — 5-year commitment to limited WFM</td>
+        <td>If PeopleFirst is signed with scheduling included, the prospect commits to 3–5 years of "glorified spreadsheet" scheduling while competitors adopt demand-driven WFM. The 75% early exit penalty makes mid-contract correction prohibitively expensive.</td>
+        <td class="impact">Compounding competitive disadvantage. Harder to model — but in a margin-sensitive retail environment, 3–5 years without demand scheduling is a significant structural risk.</td>
+        <td>Position Sona alongside MHR HR/payroll now. HR stays in MHR. Sona handles scheduling + T&A. No contract conflict. When MHR renewal arrives, Sona's WFM ROI makes the decision simple.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- PRICING COMPARISON -->
+  <div class="section-break"><hr><span>Pricing — what PeopleFirst actually costs</span></div>
+
+  <div class="warning-box">
+    <strong>&#9888;&#65039; Watch-out:</strong> MHR is offering PeopleFirst at <strong>no incremental cost</strong> to existing iTrent customers. The "free" scheduling module is the anchor. Reframe the conversation: the cost is not the licence fee — it is <strong>3–5 years of suboptimal scheduling outcomes</strong> and the 75% early termination penalty if they try to exit.
+  </div>
+
+  <div class="pricing-grid">
+    <div class="pricing-card sona-pricing">
+      <div class="pricing-card-header">
+        <span class="pricing-vendor-label">Sona</span>
+        <span class="pricing-tier-name">Workforce Management — Retail</span>
+      </div>
+      <div class="pricing-rows">
+        <div class="pricing-row">
+          <span class="pricing-row-label">Model</span>
+          <span class="pricing-row-value">Per user, per month (PUPM) — modular</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Scheduling</span>
+          <span class="pricing-row-value">~£4.00 PUPM (rate card, 1,000 users) <span class="source-badge" data-source="Sona Pricing Slides — project file">Pricing</span><span class="year-badge" data-year="2026">2026</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Labour Productivity</span>
+          <span class="pricing-row-value">~£2.00 PUPM (rate card) <span class="source-badge" data-source="Sona Pricing Slides — project file">Pricing</span><span class="year-badge" data-year="2026">2026</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">HR add-on</span>
+          <span class="pricing-row-value">~£4.00 PUPM (rate card, 1,000 users) <span class="source-badge" data-source="Sona Pricing Slides — project file">Pricing</span><span class="year-badge" data-year="2026">2026</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Payment terms</span>
+          <span class="pricing-row-value">Annual (base) / Quarterly (+10%) / Monthly (+20%)</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Implementation</span>
+          <span class="pricing-row-value">Fixed-fee — scoped upfront, no surprises</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Annual uplift</span>
+          <span class="pricing-row-value">CPI + 5% innovation fee</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-card comp-pricing">
+      <div class="pricing-card-header">
+        <span class="pricing-vendor-label">MHR PeopleFirst (incumbent)</span>
+        <span class="pricing-tier-name">Estimated cost signals</span>
+      </div>
+      <div class="pricing-rows">
+        <div class="pricing-row">
+          <span class="pricing-row-label">WFM / Scheduling</span>
+          <span class="pricing-row-value">Offered free to iTrent renewals (Apr 2026) <span class="source-badge" data-source="Jollyes deal intelligence — #sales-jollyes Slack, April 2026">Slack</span><span class="year-badge" data-year="2026">2026</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">HR module</span>
+          <span class="pricing-row-value">~£7 PEPM (estimated) <span class="source-badge" data-source="Prior Sona battlecard — March 2026 Notion intelligence; G-Cloud pricing signals">Notion</span><span class="year-badge" data-year="2026">2026</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">HR + Payroll</span>
+          <span class="pricing-row-value">~£13 PEPM (estimated) <span class="source-badge" data-source="Prior Sona battlecard — March 2026; G-Cloud entry £2.25/user/month for HR-only">Notion</span><span class="year-badge" data-year="2026">2026</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">G-Cloud (public)</span>
+          <span class="pricing-row-value">£2.25/user/month (HR entry) <span class="source-badge" data-source="UK Digital Marketplace G-Cloud listing — MHR">Web</span><span class="year-badge" data-year="2026">2026</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Early exit penalty</span>
+          <span class="pricing-row-value">75% of unexpired contract value (confirmed in MHR MSA) <span class="source-badge" data-source="MHR MSA — confirmed in March 2026 Sona deal intelligence">Notion</span><span class="year-badge" data-year="2026">2026</span></span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Charges from</span>
+          <span class="pricing-row-value">Agreement date — not go-live. Implementation overruns = you pay.</span>
+        </div>
+        <div class="pricing-row">
+          <span class="pricing-row-label">Price increase</span>
+          <span class="pricing-row-value">Open price increase clauses in MSA — no bands for headcount growth</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pricing-note">
+    <span class="pricing-note-label">&#128161; Reframe</span>
+    When PeopleFirst is free, the conversation is not about licence cost. Ask: "What is it worth in revenue terms to staff your weekends and peak periods correctly? If Sona recovers 2–3% of revenue at peak by deploying labour to demand — what does that look like on your estate?" Use the cost-of-staying table to quantify inaction.
+  </div>
+
+  <!-- MIGRATION STORY -->
+  <div class="section-break"><hr><span>The migration story — Sona alongside MHR, not replacing it</span></div>
+
+  <div class="grid-2" style="align-items: start;">
+    <div>
+      <div class="eyebrow">
+        <svg viewBox="-3 0 90 90"><path d="M38.093 3.106C40.06 1.138 43.25 1.138 45.218 3.106L83.436 41.324C85.404 43.292 85.404 46.482 83.436 48.449L45.215 86.671C43.247 88.638 40.057 88.638 38.09 86.671L-0.129 48.452C-2.096 46.485 -2.096 43.295 -0.129 41.327L38.093 3.106Z"/></svg>
+        <span>Typical MHR &#x2192; Sona migration timeline (retail WFM-first)</span>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Weeks 1–2</div>
+            <div class="timeline-title">Integration scoping &amp; data mapping</div>
+            <div class="timeline-desc">Sona integration team maps MHR iTrent data flows — employee records, holiday entitlements, pay rules. Integration architecture agreed: iTrent sends starters/leavers/contracts to Sona; Sona sends gross pay output to iTrent for payroll. HR stays in MHR. No disruption to payroll cycle.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Weeks 3–4</div>
+            <div class="timeline-title">Configuration &amp; labour model setup</div>
+            <div class="timeline-desc">Sona configured to match existing pay rules and store formats. Labour model defined by store size and format. Demand inputs (transactions, revenue, IPT) connected. Clock-in/out geofences set per site. Integration tested in sandbox.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Weeks 5–6</div>
+            <div class="timeline-title">Pilot site(s) go-live</div>
+            <div class="timeline-desc">1–3 pilot stores go live on Sona scheduling and clock-in/out. MHR remains live for all other stores. Managers trained. Demand-vs-actual data begins accumulating. Business case evidence starts building from live performance.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div><div class="timeline-line"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Weeks 7–10</div>
+            <div class="timeline-title">Phased rollout across estate</div>
+            <div class="timeline-desc">Remaining stores rolled out in waves, grouped by region or cluster. MHR continues to handle payroll and HR in parallel. Full cutover on confirmed date with no payroll disruption.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-left"><div class="timeline-dot"></div></div>
+          <div class="timeline-content">
+            <div class="timeline-week">Month 4+</div>
+            <div class="timeline-title">Steady state &amp; MHR renewal planning</div>
+            <div class="timeline-desc">Dedicated CSM assigned. Quarterly business reviews. Labour cost benchmarking across estate. When MHR renewal arrives — 12–18 months of live Sona performance data to inform HR/payroll decision from a position of strength.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:16px;">
+      <div class="card amber-tint">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.5"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          Migration risk mitigators
+        </div>
+        <div style="font-size:13px; font-weight:300; line-height:1.7; display:flex; flex-direction:column; gap:8px;">
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">&#10003;</span><span><strong>HR and payroll stay in MHR throughout</strong> — no disruption to payroll cycle</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">&#10003;</span><span><strong>Live MHR iTrent + Sona integration in production</strong> — Affinity Trust and Salutem running this model today</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">&#10003;</span><span><strong>Pilot-first approach</strong> — 1–3 stores prove the model before estate-wide rollout</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">&#10003;</span><span><strong>Fixed-fee implementation</strong> — no surprise costs mid-project</span></div>
+          <div style="display:flex; gap:10px;"><span style="color:var(--lime-500); font-weight:600;">&#10003;</span><span><strong>No MHR contract break required</strong> — Sona sits alongside iTrent/PeopleFirst for HR/payroll</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-400)" stroke-width="1.5"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Best time to initiate
+        </div>
+        <div style="font-size:13px; font-weight:300; line-height:1.7;">Start the conversation <strong>before PeopleFirst scheduling is committed to</strong>. Even if the MHR iTrent contract has 2+ years left, Sona can be deployed on WFM alongside it — with no contract conflict. The MHR renewal then becomes an expansion conversation, not a displacement.</div>
+      </div>
+
+      <div class="card dark">
+        <div class="card-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-300)" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          Killer discovery questions
+        </div>
+        <div style="font-size:13px; font-weight:300; line-height:1.65; display:flex; flex-direction:column; gap:8px; color: var(--stone-300);">
+          <div>"When MHR demos People First scheduling — can they show you demand-driven forecasting from your actual transaction or footfall data? Ask them to demo that specifically."</div>
+          <div>"How are your store managers currently building rotas — do they start from a labour model, or from last week's schedule?"</div>
+          <div>"Can you see, in real time, how your scheduling decisions this week are tracking against your labour budget — before the rota goes live?"</div>
+          <div>"Have you committed to People First for scheduling yet, or is that still under evaluation?"</div>
+          <div>"What does your labour cost look like as a percentage of revenue on your best-staffed weekend vs your worst-staffed weekend — and can your current system show you that comparison?"</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STAKEHOLDER OBJECTIONS -->
+  <div class="section-break"><hr><span>Stakeholder objections — by role</span></div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">Finance Director</span>
+      <span class="stakeholder-concern">"PeopleFirst is being offered for free — why would we pay for Sona on top?"</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      The licence fee is zero — but the scheduling outcome is also zero. PeopleFirst's WFM module cannot do demand-driven scheduling from your transaction or footfall data. You'll still have managers building rotas from habit, not from demand signals. At Jollyes (120 stores, scaling to 250+), the business case for Sona — against PeopleFirst on scheduling — projects a ~5% like-for-like revenue uplift from correctly staffing weekends and peak periods. That is not a technology cost; that's a revenue decision. Sona's scheduling fee pays for itself before the end of quarter one in most retail deployments.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">HR Director / Head of People</span>
+      <span class="stakeholder-concern">"We've spent years configuring MHR. Switching everything is too disruptive."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      We are not asking you to switch anything. The Sona + MHR integration is live in production — Affinity Trust and Salutem run MHR iTrent for HR and payroll alongside Sona for scheduling and T&A today. Your HR records, payroll processing, and MHR configuration stay untouched. Sona adds scheduling, clock-in/out, and a frontline app on top. When your MHR contract comes up for renewal, you can evaluate the full picture from a position of 12–18 months of live Sona performance data.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">Operations Director</span>
+      <span class="stakeholder-concern">"PeopleFirst handles our scheduling as part of the same system — simpler."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      It is simpler in theory. In practice, PeopleFirst WFM cannot do demand-driven scheduling from your sales data. Your managers will still build schedules manually — from last week's rota or from gut feel — just in a slightly cleaner interface. We have direct evidence from a Jollyes evaluation in March 2026: their Head of Transformation described PeopleFirst scheduling as "basic functionality — a glorified spreadsheet" with "no proper demand-generating tool." Ask MHR to demo demand scheduling from your transaction data. If they cannot, simplicity is not the right word for it.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">IT / Systems</span>
+      <span class="stakeholder-concern">"PeopleFirst is already in our stack — adding Sona means another integration."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      The MHR-Sona integration is a known, tested pattern — not a new engineering problem. We have a live production integration with MHR iTrent for two organisations today. Employee data flows from MHR to Sona automatically. Gross pay output flows back to MHR for payroll. The integration is scoped in week one before anything is signed, and our implementation team handles it. One caution: PeopleFirst's own API story has some gaps — at Jollyes, there was no standard API connection available for scheduling, requiring custom development on MHR's side. Sona's integration is already built.
+    </div>
+  </div>
+
+  <div class="stakeholder-block">
+    <div class="stakeholder-header">
+      <span class="stakeholder-role">Store Managers / Ops Team</span>
+      <span class="stakeholder-concern">"Our staff know the MHR system — retraining everyone is a huge ask."</span>
+    </div>
+    <div class="stakeholder-response">
+      <span class="response-label">Sona</span>
+      Do your frontline store staff actually use the scheduling side of MHR today? In most retail organisations we speak to, the scheduling view is a manager tool — frontline staff check a notice board or get a WhatsApp message. Sona's employee app is designed for frontline workers who have never used a WFM tool before — mobile-first, self-explanatory, and most staff are self-sufficient within a day of go-live. Managers take slightly longer but we provide in-person training per site. The Sona app has consistently been rated as easier to use than MHR in side-by-side evaluations.
+    </div>
+  </div>
+
+  <!-- REFERENCE CUSTOMERS -->
+  <div class="section-break"><hr><span>Reference customers — MHR customers running Sona alongside</span></div>
+
+  <div class="card dark">
+    <div class="card-title">
+      <svg viewBox="0 0 24 24" fill="none" stroke="var(--stone-300)" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      Customers running MHR iTrent + Sona (proof of dual-vendor model)
+    </div>
+
+    <div class="reference-item">
+      <span class="reference-tag">Care</span>
+      <div class="reference-content">
+        <h4>Affinity Trust — first live MHR iTrent + Sona integration (Nov 2023)</h4>
+        <p>2,300+ staff. Original integration customer proving the MHR-Sona production pattern. HR and payroll remain in MHR iTrent; Sona handles scheduling and T&A. Integration live and stable for 2+ years. <span class="source-badge" data-source="Sona product integration docs — Notion, December 2025">Notion</span><span class="year-badge" data-year="2025">2025</span></p>
+      </div>
+    </div>
+
+    <div class="reference-item">
+      <span class="reference-tag">Care</span>
+      <div class="reference-content">
+        <h4>Salutem Care and Education — MHR iTrent + Sona. £1.3M savings. 99% payroll query reduction.</h4>
+        <p>3,000+ staff. MHR iTrent for HR/payroll alongside Sona for WFM. £1.3M operational savings in first year. 99% reduction in payroll queries from staff. Dual-vendor model proved at scale. Contact via Sona CSM for reference call. <span class="source-badge" data-source="Sona customer story — March 2026 battlecard, Notion">Notion</span><span class="year-badge" data-year="2026">2026</span></p>
+      </div>
+    </div>
+
+    <div class="reference-item">
+      <span class="reference-tag">Retail</span>
+      <div class="reference-content">
+        <h4>Paul UK — Retail WFM implementation 2024</h4>
+        <p>Sona WFM deployed in retail environment. Confirm current status and available metrics with your CSM before sharing in a prospect conversation. <span class="source-badge" data-source="Sona deal records — prior battlecard, March 2026">Notion</span><span class="year-badge" data-year="2024">2024</span></p>
+      </div>
+    </div>
+
+    <div class="reference-item" style="border-bottom:none; padding-bottom:0;">
+      <span class="reference-tag" style="background:rgba(255,255,255,0.08); color:var(--stone-400);">Add</span>
+      <div class="reference-content">
+        <h4>Add retail-specific WFM references here</h4>
+        <p>Ask your CSM for Sona retail customers willing to speak to prospects. Sector-specific references close deals — a retail operations director speaking to another retail operations director is worth more than any demo.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TALK TRACKS -->
+  <div class="section-break"><hr><span>Talk tracks — live conversation scripts</span></div>
+
+  <div style="display:flex; flex-direction:column; gap:12px;">
+    <div class="stakeholder-block">
+      <div class="stakeholder-header">
+        <span class="stakeholder-role">When they say</span>
+        <span class="stakeholder-concern">"PeopleFirst is free — we're going to use it for scheduling."</span>
+      </div>
+      <div class="stakeholder-response">
+        <span class="response-label">Say this</span>
+        "That makes a lot of commercial sense on the surface — and I'd encourage you to sign the HR and payroll piece. But before you lock in scheduling for 3–5 years, I'd ask them one specific question: can they demo demand-driven scheduling from your actual transaction or footfall data — not from a template store? If the answer is yes, great. If the answer is 'that's on the roadmap' or they show you a template rota — that's worth understanding before you sign. We'd love to put both approaches in front of you, side by side, for two or three of your stores."
+      </div>
+    </div>
+
+    <div class="stakeholder-block">
+      <div class="stakeholder-header">
+        <span class="stakeholder-role">When they say</span>
+        <span class="stakeholder-concern">"We're already on MHR and don't want another vendor."</span>
+      </div>
+      <div class="stakeholder-response">
+        <span class="response-label">Say this</span>
+        "Completely understood — and I'm not asking you to replace MHR. Two of our customers — Affinity Trust (2,300 staff) and Salutem (3,000 staff) — have run MHR iTrent and Sona simultaneously for over two years. MHR handles HR and payroll. Sona handles scheduling and T&A. They integrate in production. The HR team's experience of MHR doesn't change. The scheduling experience for managers and frontline staff is transformed. It's not a vendor switch — it's adding the scheduling capability that MHR doesn't have."
+      </div>
+    </div>
+
+    <div class="stakeholder-block">
+      <div class="stakeholder-header">
+        <span class="stakeholder-role">When they say</span>
+        <span class="stakeholder-concern">"We're not sure there's enough ROI to justify the cost."</span>
+      </div>
+      <div class="stakeholder-response">
+        <span class="response-label">Say this</span>
+        "Fair question. Let me put some numbers on it. If Sona helps you staff your weekends and lunchtimes correctly — based on transaction demand rather than manager habit — the uplift on a 120-store estate is typically 2–5% of revenue at peak. On £50M revenue that's £1–2.5M in recovered sales. The cost of Sona scheduling is a fraction of that. We can model this against your actual store data for three representative sites — one well-staffed, one average, one under-staffed — and show you the gap before you commit to anything."
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-inner">
+    <div style="color:#fff; flex-shrink:0;">
+      <svg width="60" height="16" viewBox="0 0 867 234" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M92.8669 233.457C78.8939 233.457 66.1032 231.737 54.4948 228.298C43.1014 224.858 32.8904 219.807 23.8616 213.143C16.0707 207.252 8.95171 200.269 2.50456 192.195C1.01672 190.332 1.12716 187.675 2.70091 185.884L26.1359 159.208C28.2727 156.776 32.1127 156.966 34.1006 159.522C43.3465 171.408 52.5093 179.715 61.5888 184.444C72.1224 189.603 83.5158 192.183 95.769 192.183C102.433 192.183 108.345 191.323 113.504 189.603C118.878 187.669 123.07 184.981 126.08 181.542C129.089 178.102 130.594 174.018 130.594 169.289C130.594 165.849 129.842 162.732 128.337 159.938C126.832 156.928 124.682 154.348 121.888 152.199C119.093 149.834 115.761 147.792 111.892 146.072C108.022 144.137 103.723 142.525 98.9936 141.235C94.2642 139.73 89.105 138.548 83.5157 137.688C71.4774 134.894 60.9439 131.562 51.9152 127.692C42.8865 123.608 35.3625 118.663 29.3434 112.859C23.3242 106.84 18.8099 100.068 15.8003 92.5445C13.0057 85.0205 11.6084 76.5292 11.6084 67.0706C11.6084 57.3969 13.7581 48.4757 18.0575 40.3068C22.3569 31.923 28.2685 24.7215 35.7925 18.7024C43.5314 12.6832 52.3451 8.06137 62.2337 4.83682C72.3373 1.61227 82.9783 0 94.1568 0C107.915 0 119.953 1.61227 130.272 4.83682C140.59 7.84639 149.511 12.2533 157.035 18.0575C163.708 23.0621 169.422 29.0257 174.177 35.9482C175.515 37.8962 175.174 40.5098 173.476 42.1539L149.856 65.0288C147.676 67.1392 144.15 66.8484 142.175 64.5459C138.659 60.4475 134.906 56.8821 130.917 53.8499C125.757 49.7655 120.061 46.7559 113.826 44.8212C107.807 42.6715 101.573 41.5967 95.1241 41.5967C88.0301 41.5967 81.9035 42.564 76.7442 44.4987C71.5849 46.2185 67.5005 48.7981 64.4909 52.2377C61.6963 55.6772 60.299 59.8691 60.299 64.8134C60.299 68.6828 61.2664 72.1224 63.2011 75.1319C65.1358 78.1415 67.9304 80.8286 71.5849 83.1933C75.2394 85.343 79.6463 87.2777 84.8056 88.9975C89.9648 90.7173 95.6615 92.222 101.896 93.5119C113.719 95.8765 124.36 98.9936 133.819 102.863C143.277 106.733 151.339 111.462 158.003 117.051C164.882 122.425 170.149 128.874 173.803 136.398C177.458 143.707 179.285 151.984 179.285 161.227C179.285 176.49 175.63 189.496 168.321 200.244C161.012 210.993 150.909 219.269 138.011 225.073C125.112 230.663 110.065 233.457 92.8669 233.457Z" fill="currentColor"/>
+        <path d="M818.093 143.105C820.061 141.137 823.251 141.137 825.219 143.105L863.437 181.323C865.405 183.291 865.405 186.481 863.437 188.449L825.216 226.67C823.248 228.638 820.058 228.638 818.091 226.67L779.872 188.451C777.905 186.484 777.905 183.294 779.872 181.326L818.093 143.105Z" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="footer-note">
+      <strong>&#9888; Important:</strong> This battlecard was generated using Sona internal deal intelligence (HubSpot, Slack, Granola, Notion), live web research, and MHR public sources. Intelligence sourced from Jollyes active deal, Together Trust Gong recording, and prior Sona vs MHR battlecard (March 2026). Pricing signals are indicative — verify directly before quoting. Reference customer details must be confirmed with your CSM. <strong>Generated: 16 April 2026</strong>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  var now = new Date();
+  var currentYear = now.getFullYear();
+  var currentMonth = now.getMonth();
+  document.querySelectorAll(".year-badge").forEach(function(badge) {
+    var year = parseInt(badge.getAttribute("data-year"), 10);
+    if (isNaN(year)) return;
+    var monthsOld = (currentYear - year) * 12 + currentMonth;
+    if (monthsOld <= 12) { badge.classList.add("year-green"); }
+    else if (monthsOld <= 36) { badge.classList.add("year-amber"); }
+    else { badge.classList.add("year-red"); }
+  });
+})();
+</script>
+</body>
+</html>
